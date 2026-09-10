@@ -1,0 +1,136 @@
+/* ==========================================================
+   Nestora Login Page Stylesheet
+   Theme: Modern, Professional, Dark Design
+   ========================================================== */
+
+/* Global Styling */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-background-color: #F5F7FA;
+}
+
+/* Left Panel - Branding Side */
+.left-panel {
+    -fx-background-color: linear-gradient(135deg, #1A1A1A 0%, #0D0D0D 100%);
+}
+
+/* Image View - Rounded Corners */
+.left-panel ImageView {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 8, 0.05, 0, 3);
+}
+
+/* Brand Title */
+.brand-title {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 900;
+    -fx-font-size: 36px;
+    -fx-font-family: "Arial Black", "Helvetica Neue", sans-serif;
+    -fx-padding: 15px 25px 15px 25px;
+    -fx-background-color: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(13, 13, 13, 0.9));
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0.1, 0, 4);
+    -fx-letter-spacing: 1px;
+}
+
+/* Logo Container - Rounded Corners */
+.logo-container {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0.1, 0, 2);
+}
+
+/* Additional Left Panel Labels */
+.left-panel Label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 900;
+    -fx-font-size: 28px;
+    -fx-font-family: "Arial Black", "Helvetica Neue", sans-serif;
+}
+
+/* Brand Subtitle */
+.brand-subtitle {
+    -fx-text-fill: rgba(255, 255, 255, 0.85);
+    -fx-font-size: 14px;
+}
+
+/* Right Panel - Login Form */
+.right-panel {
+    -fx-background-color: #FFFFFF;
+}
+
+/* Login Form Title */
+.login-title {
+    -fx-text-fill: #1A1A1A;
+    -fx-font-weight: 900;
+    -fx-font-size: 36px;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+/* Login Form Subtitle */
+.login-subtitle {
+    -fx-text-fill: #7B8BA8;
+    -fx-font-size: 14px;
+}
+
+/* Form Labels */
+.form-label {
+    -fx-text-fill: #1A1A1A;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+}
+
+/* Custom TextField Styling */
+.text-field-custom {
+    -fx-border-color: #D0D0D0;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 12px 15px;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-text-fill: #1A1A1A;
+}
+
+.text-field-custom:focused {
+    -fx-border-color: #1A1A1A;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(26, 26, 26, 0.2), 8, 0.05, 0, 2);
+}
+
+.text-field-custom:prompt-text-fill {
+    -fx-text-fill: #A0AABC;
+}
+
+/* Login Button */
+.login-button {
+    -fx-background-color: linear-gradient(to bottom, #1A1A1A, #0D0D0D);
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 700;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: transparent;
+    -fx-padding: 12px 24px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(26, 26, 26, 0.25), 8, 0.08, 0, 3);
+}
+
+.login-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #0D0D0D, #000000);
+    -fx-effect: dropshadow(gaussian, rgba(26, 26, 26, 0.35), 12, 0.1, 0, 4);
+}
+
+.login-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #000000, #000000);
+    -fx-effect: dropshadow(gaussian, rgba(26, 26, 26, 0.2), 6, 0.05, 0, 2);
+}
+
+/* Footer Text */
+.footer-text {
+    -fx-text-fill: #A0AABC;
+    -fx-font-size: 12px;
+}

@@ -1,0 +1,227 @@
+/* ================================
+   Customer Master - Main Background
+   ================================ */
+
+.root {
+    -fx-font-family: "Inter";
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #F5F8FF,
+            #EEF3FF
+    );
+}
+
+
+/* ================================
+   Main Content Pane
+   ================================ */
+
+AnchorPane > Pane {
+    -fx-background-color: transparent;
+}
+
+
+/* ================================
+   Page Title
+   ================================ */
+
+Label {
+    -fx-text-fill: #2E3445;
+    -fx-font-family: "Inter";
+}
+
+Label[text="Customer Master"] {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+
+/* ================================
+   Form Labels
+   ================================ */
+
+Label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #68748A;
+}
+
+
+/* ================================
+   Text Fields
+   ================================ */
+
+TextField {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 9px;
+    -fx-border-color: #DCE5F5;
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+    -fx-padding: 0 11px;
+    -fx-text-fill: #2E3445;
+    -fx-prompt-text-fill: #A4AEC0;
+    -fx-font-size: 13px;
+}
+
+TextField:focused {
+    -fx-border-color: #5D7CFF;
+    -fx-border-width: 1.5px;
+    -fx-background-color: #FFFFFF;
+}
+
+
+/* ================================
+   Customer Type ComboBox
+   ================================ */
+
+ComboBox {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 9px;
+    -fx-border-color: #DCE5F5;
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+    -fx-font-size: 13px;
+}
+
+ComboBox:focused {
+    -fx-border-color: #5D7CFF;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2E3445;
+}
+
+
+/* ================================
+   Photo Areas
+   ================================ */
+
+Rectangle {
+    -fx-fill: #FFFFFF;
+    -fx-stroke: #DCE5F5;
+    -fx-stroke-width: 1px;
+}
+
+
+/* ================================
+   Image Preview
+   ================================ */
+
+ImageView {
+    -fx-opacity: 1;
+}
+
+
+/* ================================
+   Buttons - General
+   ================================ */
+
+Button {
+    -fx-background-color: #5D7CFF;
+    -fx-text-fill: white;
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+    -fx-padding: 8px 17px;
+    -fx-cursor: hand;
+}
+
+Button:hover {
+    -fx-background-color: #4A6BF5;
+}
+
+Button:pressed {
+    -fx-background-color: #3856D8;
+}
+
+
+/* ================================
+   Search Button
+   ================================ */
+
+#btnSearch {
+    -fx-background-color: #5D7CFF;
+}
+
+
+/* ================================
+   Browse Buttons
+   ================================ */
+
+#btnBrowse1,
+#btnBrowse2 {
+    -fx-background-color: #EAF0FF;
+    -fx-text-fill: #4D67D9;
+    -fx-border-color: #D3DEFA;
+    -fx-border-width: 1px;
+    -fx-border-radius: 9px;
+}
+
+#btnBrowse1:hover,
+#btnBrowse2:hover {
+    -fx-background-color: #DDE7FF;
+}
+
+
+/* ================================
+   Bottom Action Card
+   ================================ */
+
+Pane[layoutX="90.0"][layoutY="569.0"] {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 16px;
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(60, 80, 130, 0.10),
+            18,
+            0.15,
+            0,
+            5
+    );
+}
+
+
+/* ================================
+   Bottom Action Buttons
+   ================================ */
+
+#btnSave,
+#btnUpdate {
+    -fx-background-color: #5D7CFF;
+}
+
+#btnSave:hover,
+#btnUpdate:hover {
+    -fx-background-color: #4A6BF5;
+}
+
+
+#btnDelete {
+    -fx-background-color: #FFF0F2;
+    -fx-text-fill: #D94D68;
+    -fx-border-color: #FFD5DD;
+    -fx-border-width: 1px;
+    -fx-border-radius: 9px;
+}
+
+#btnDelete:hover {
+    -fx-background-color: #FFE3E8;
+}
+
+
+#btnClear {
+    -fx-background-color: #F0F3F8;
+    -fx-text-fill: #536078;
+    -fx-border-color: #DCE3EF;
+    -fx-border-width: 1px;
+    -fx-border-radius: 9px;
+}
+
+#btnClear:hover {
+    -fx-background-color: #E5EAF2;
+}

@@ -1,0 +1,101 @@
+/* ==========================================================
+   Nestora — Admin Dashboard Stylesheet
+   Theme: Professional, clean, modern desktop application
+   ========================================================== */
+
+/* Global font — Inter with safe system fallbacks */
+.root {
+    -fx-font-family: "Inter", "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-background-color: linear-gradient(to bottom, #F0F4F9 0%, #E6EEF8 40%, #F5F7FB 100%);
+}
+
+/* Inner container - transparent to show root background */
+.content-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* ---------- Dashboard Title ---------- */
+.dashboard-title {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial Black", "Helvetica Neue", sans-serif;
+    -fx-font-weight: 900;
+    -fx-font-size: 34px;
+    -fx-padding: 12px 30px 12px 30px;
+    -fx-text-alignment: center;
+    -fx-background-color: linear-gradient(135deg, #3D59C8 0%, #2E47A8 100%);
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(61, 89, 200, 0.35), 12, 0.12, 0, 4);
+    -fx-letter-spacing: 0.5px;
+}
+
+/* ---------- Cards ---------- */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #DCEAF5;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(13, 27, 42, 0.1), 10, 0.08, 0, 2.5);
+    -fx-cursor: hand;
+    -fx-padding: 0;
+}
+
+.card:hover {
+    -fx-background-color: #FAFBFC;
+    -fx-border-color: #B5D4F5;
+    -fx-effect: dropshadow(gaussian, rgba(91, 126, 255, 0.2), 15, 0.15, 0, 5);
+}
+
+/* ---------- Card Action Buttons ---------- */
+.card-button {
+    -fx-background-color: linear-gradient(to bottom, #5B7EFF, #4A6DE0);
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: transparent;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-padding: 10px 20px 10px 20px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(91, 126, 255, 0.25), 6, 0.05, 0, 2);
+}
+
+.card-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #4A6DE0, #3D59C8);
+    -fx-effect: dropshadow(gaussian, rgba(91, 126, 255, 0.4), 10, 0.1, 0, 4);
+}
+
+.card-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #3D59C8, #2E47A8);
+    -fx-effect: dropshadow(gaussian, rgba(91, 126, 255, 0.3), 6, 0.05, 0, 2);
+}
+
+/* ---------- Logout Button (Secondary/Outline Style) ---------- */
+.logout-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #5B7EFF;
+    -fx-border-color: #C5D9F5;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-padding: 10px 25px 10px 25px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(13, 27, 42, 0.06), 5, 0, 0, 1.5);
+}
+
+.logout-button:hover {
+    -fx-background-color: #F5F9FF;
+    -fx-border-color: #E63946;
+    -fx-text-fill: #E63946;
+    -fx-effect: dropshadow(gaussian, rgba(230, 57, 70, 0.2), 8, 0.05, 0, 2.5);
+}
+
+.logout-button:pressed {
+    -fx-background-color: #E8EFF8;
+    -fx-border-color: #4A6DE0;
+    -fx-text-fill: #3D59C8;
+}

@@ -1,0 +1,416 @@
+/* =========================================================
+   NESTORA - DEALS PAGE
+   macOS / iOS inspired styling
+   ========================================================= */
+
+.root {
+    -fx-font-family: "Inter";
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #EEF3FF 0%,
+            #F7F9FF 52%,
+            #FDFDFF 100%
+    );
+}
+
+
+/* =========================================================
+   MAIN PAGE
+   ========================================================= */
+
+AnchorPane {
+    -fx-background-color: transparent;
+}
+
+
+/* Main content Pane */
+AnchorPane > Pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+
+/* =========================================================
+   PAGE TITLE
+   ========================================================= */
+
+Label[text="Finalized Deals"] {
+    -fx-font-family: "Inter";
+    -fx-font-size: 23px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #27324A;
+}
+
+
+/* =========================================================
+   DEAL SECTIONS
+   Replaces the old plain black borders
+   ========================================================= */
+
+/* Seller / Property section */
+Pane[layoutX="11.0"][layoutY="47.0"] {
+
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-background-radius: 18px;
+
+    -fx-effect:
+            dropshadow(
+                    gaussian,
+                    rgba(57, 76, 120, 0.10),
+                    18,
+                    0.15,
+                    0,
+                    5
+            );
+}
+
+
+/* Buyer / Deal amount section */
+Pane[layoutX="10.0"][layoutY="197.0"] {
+
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-background-radius: 18px;
+
+    -fx-effect:
+            dropshadow(
+                    gaussian,
+                    rgba(57, 76, 120, 0.10),
+                    18,
+                    0.15,
+                    0,
+                    5
+            );
+}
+
+
+/* Registry / Commission section */
+Pane[layoutX="12.0"][layoutY="370.0"] {
+
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-background-radius: 18px;
+
+    -fx-effect:
+            dropshadow(
+                    gaussian,
+                    rgba(57, 76, 120, 0.10),
+                    18,
+                    0.15,
+                    0,
+                    5
+            );
+}
+
+
+/* =========================================================
+   FORM LABELS
+   ========================================================= */
+
+Pane Label {
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+
+    -fx-text-fill: #68748A;
+}
+
+
+/* =========================================================
+   TEXT FIELDS
+   ========================================================= */
+
+TextField {
+
+    -fx-background-color: #F8FAFE;
+
+    -fx-border-color: #E0E7F3;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+
+    -fx-background-radius: 10px;
+
+    -fx-padding: 0 11px;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #2E3445;
+
+    -fx-prompt-text-fill: #A0A9B9;
+}
+
+
+/* Focus */
+TextField:focused {
+
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #8EA4FF;
+    -fx-border-width: 1.4px;
+
+    -fx-effect:
+            dropshadow(
+                    gaussian,
+                    rgba(93, 124, 255, 0.16),
+                    8,
+                    0.20,
+                    0,
+                    0
+            );
+}
+
+
+/* =========================================================
+   DATE PICKER
+   ========================================================= */
+
+DatePicker {
+
+    -fx-background-color: #F8FAFE;
+
+    -fx-border-color: #E0E7F3;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+
+    -fx-background-radius: 10px;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+}
+
+
+/* Date picker text field */
+DatePicker .text-field {
+
+    -fx-background-color: transparent;
+
+    -fx-border-color: transparent;
+
+    -fx-padding: 0 8px;
+}
+
+
+/* Calendar button */
+DatePicker .arrow-button {
+
+    -fx-background-color: transparent;
+
+    -fx-background-radius: 8px;
+}
+
+
+/* Hover calendar */
+DatePicker:hover {
+
+    -fx-border-color: #C8D3EA;
+}
+
+
+/* Focus */
+DatePicker:focused {
+
+    -fx-border-color: #8EA4FF;
+
+    -fx-effect:
+            dropshadow(
+                    gaussian,
+                    rgba(93, 124, 255, 0.14),
+                    8,
+                    0.18,
+                    0,
+                    0
+            );
+}
+
+
+/* =========================================================
+   ALL BUTTONS
+   ========================================================= */
+
+Button {
+
+    -fx-background-color: #5D7CFF;
+
+    -fx-text-fill: #FFFFFF;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 600;
+
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+
+    -fx-padding: 7px 14px;
+
+    -fx-cursor: hand;
+
+    -fx-effect:
+            dropshadow(
+                    gaussian,
+                    rgba(93, 124, 255, 0.20),
+                    8,
+                    0.15,
+                    0,
+                    3
+            );
+}
+
+
+/* Hover */
+Button:hover {
+
+    -fx-background-color: #4A6BF5;
+
+    -fx-effect:
+            dropshadow(
+                    gaussian,
+                    rgba(93, 124, 255, 0.28),
+                    10,
+                    0.18,
+                    0,
+                    4
+            );
+}
+
+
+/* Pressed */
+Button:pressed {
+
+    -fx-background-color: #3856D8;
+
+    -fx-effect: none;
+}
+
+
+/* =========================================================
+   FETCH BUTTON
+   ========================================================= */
+
+#btnFetch {
+
+    -fx-min-width: 115px;
+    -fx-pref-width: 115px;
+
+    -fx-min-height: 34px;
+    -fx-pref-height: 34px;
+
+    -fx-padding: 7px 12px;
+}
+
+
+/* =========================================================
+   SAVE BUTTON
+   ========================================================= */
+
+#btnSave {
+
+    -fx-min-width: 90px;
+    -fx-pref-width: 90px;
+
+    -fx-min-height: 36px;
+    -fx-pref-height: 36px;
+}
+
+
+/* =========================================================
+   MODIFY BUTTON
+   ========================================================= */
+
+#btnModify {
+
+    -fx-min-width: 90px;
+    -fx-pref-width: 90px;
+
+    -fx-min-height: 36px;
+    -fx-pref-height: 36px;
+
+    -fx-background-color: #EEF2FF;
+
+    -fx-text-fill: #4C65D7;
+
+    -fx-border-color: #D6DEFA;
+    -fx-border-width: 1px;
+
+    -fx-effect: none;
+}
+
+
+#btnModify:hover {
+
+    -fx-background-color: #E4EAFF;
+
+    -fx-border-color: #C5D1F7;
+}
+
+
+/* =========================================================
+   RADIO BUTTONS
+   ========================================================= */
+
+RadioButton {
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #566176;
+}
+
+
+/* Radio circle */
+RadioButton .radio {
+
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #BEC8DC;
+    -fx-border-width: 1.4px;
+
+    -fx-border-radius: 50%;
+}
+
+
+/* Selected */
+RadioButton:selected .radio {
+
+    -fx-background-color: #5D7CFF;
+
+    -fx-border-color: #5D7CFF;
+}
+
+
+RadioButton:selected .dot {
+
+    -fx-background-color: #FFFFFF;
+}
+
+
+/* =========================================================
+   SUBTLE SECTION DIFFERENTIATION
+   ========================================================= */
+
+/* Fetch/details area */
+Pane[layoutX="11.0"][layoutY="47.0"] Label:first-child {
+    -fx-text-fill: #4D5B75;
+}
+
+
+/* =========================================================
+   FINAL CLEANUP
+   ========================================================= */
+
+Pane {
+    -fx-font-family: "Inter";
+}

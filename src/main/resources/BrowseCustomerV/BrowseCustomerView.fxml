@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="593.0" prefWidth="788.0" stylesheets="@BrowseCustomer.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="BrowseCustomer.BrowseCustomerController">
+   <children>
+      <Pane layoutX="23.0" layoutY="24.0" prefHeight="543.0" prefWidth="749.0">
+         <children>
+            <Label layoutX="277.0" layoutY="14.0" prefHeight="38.0" prefWidth="166.0" text="Browse Customer">
+               <font>
+                  <Font size="21.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="comboCategory" layoutX="45.0" layoutY="112.0" prefHeight="26.0" prefWidth="203.0" />
+            <Label layoutX="45.0" layoutY="78.0" prefHeight="17.0" prefWidth="115.0" text="Customer Category" />
+            <Button fx:id="btnShowData" prefHeight="30.0" prefWidth="105.0" layoutX="293.0" layoutY="113.0" mnemonicParsing="false" onAction="#doShowData" text="Show Data" />
+            <TableView fx:id="TableCustomers" layoutX="47.0" layoutY="172.0" prefHeight="306.0" prefWidth="671.0" />
+            <Button fx:id="btnExcel" prefHeight="30.0" prefWidth="120.0" layoutX="229.0" layoutY="492.0" mnemonicParsing="false" onAction="#doExportExcel" text="Export To Excel" />
+            <Button fx:id="btnPDF" layoutX="365.0" prefHeight="30.0" prefWidth="120.0" layoutY="492.0" mnemonicParsing="false" onAction="#doGenPDF" text="Generate PDF" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="620.0" prefWidth="920.0" stylesheets="@DashBoard.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="DashBoard.DashBoardController">
+   <children>
+      <Pane layoutX="16.0" layoutY="20.0" prefHeight="580.0" prefWidth="888.0" styleClass="content-pane">
+         <children>
+
+            <Label layoutX="248.0" layoutY="-25.0" prefHeight="103.0" prefWidth="434.0" styleClass="dashboard-title" text="Admin DashBoard">
+               <font>
+                  <Font size="32.0" />
+               </font>
+            </Label>
+
+            <!-- Row 1 -->
+            <Pane layoutX="12.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
+               <children>
+                  <ImageView fx:id="ImgCust" fitHeight="115.0" fitWidth="150.0" layoutX="45.0" layoutY="20.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@customer.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnAddCustomer" layoutX="52.0" layoutY="148.0" mnemonicParsing="false" onAction="#doOpenCustomer" styleClass="card-button" text=" Customers" />
+               </children>
+            </Pane>
+
+            <Pane layoutX="226.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
+               <children>
+                  <ImageView fx:id="ImgProperty" fitHeight="115.0" fitWidth="150.0" layoutX="46.0" layoutY="26.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@property.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnAddProperty" layoutX="59.0" layoutY="151.0" mnemonicParsing="false" onAction="#doOpenProperty" styleClass="card-button" text=" Properties" />
+               </children>
+            </Pane>
+
+            <Pane layoutX="440.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
+               <children>
+                  <ImageView fx:id="Imgdeals" fitHeight="115.0" fitWidth="150.0" layoutX="45.0" layoutY="23.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@deals.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnAddDeals" layoutX="64.0" layoutY="148.0" mnemonicParsing="false" onAction="#doOpenDeals" styleClass="card-button" text=" Deals" />
+               </children>
+            </Pane>
+
+            <Pane layoutX="654.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
+               <children>
+                  <ImageView fx:id="ImgPropFind" fitHeight="115.0" fitWidth="150.0" layoutX="47.0" layoutY="23.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@property_finder.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnPropFind" layoutX="42.0" layoutY="144.0" mnemonicParsing="false" onAction="#doFindProp" styleClass="card-button" text="Property Finder" />
+               </children>
+            </Pane>
+
+            <!-- Row 2 -->
+            <Pane layoutX="12.0" layoutY="285.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
+               <children>
+                  <ImageView fx:id="ImgCustList" fitHeight="115.0" fitWidth="150.0" layoutX="47.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@customer_list.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnCustList" layoutX="45.0" layoutY="149.0" mnemonicParsing="false" onAction="#doListCust" styleClass="card-button" text="Customer List" />
+               </children>
+            </Pane>
+
+            <Pane layoutX="226.0" layoutY="285.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
+               <children>
+                  <ImageView fx:id="ImgDelasHis" fitHeight="115.0" fitWidth="150.0" layoutX="47.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@deal_history.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnDealsHis" layoutX="48.0" layoutY="148.0" mnemonicParsing="false" onAction="#doShowDeals" styleClass="card-button" text="Deal History" />
+               </children>
+            </Pane>
+
+            <Pane layoutX="440.0" layoutY="285.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
+               <children>
+                  <ImageView fx:id="ImgAnalytics" fitHeight="115.0" fitWidth="150.0" layoutX="45.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@analytics.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnAnalytics" layoutX="57.0" layoutY="147.0" mnemonicParsing="false" onAction="#doShowAnalytics" styleClass="card-button" text="Analytics" />
+               </children>
+            </Pane>
+
+            <Button fx:id="btnLogout" layoutX="50.0" layoutY="510.0" mnemonicParsing="false" onAction="#doLogout" prefHeight="40.0" prefWidth="120.0" styleClass="logout-button" text="Logout" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

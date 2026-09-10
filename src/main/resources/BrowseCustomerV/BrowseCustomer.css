@@ -1,0 +1,270 @@
+/* =========================================
+   BROWSE CUSTOMER - NESTORA
+   ========================================= */
+
+.root {
+    -fx-font-family: "Inter";
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #F5F8FF,
+            #EEF3FF
+    );
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+   ========================================= */
+
+AnchorPane > Pane {
+    -fx-background-color: transparent;
+}
+
+
+/* =========================================
+   GENERAL LABELS
+   ========================================= */
+
+Label {
+    -fx-font-family: "Inter";
+    -fx-text-fill: #536078;
+    -fx-font-weight: normal;
+}
+
+
+/* =========================================
+   PAGE TITLE
+   ========================================= */
+
+Label[text="Browse Customer"] {
+    -fx-text-fill: #2E3445;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================
+   CUSTOMER CATEGORY LABEL
+   ========================================= */
+
+Label[text="Customer Category"] {
+    -fx-font-size: 12px;
+    -fx-text-fill: #536078;
+    -fx-font-weight: normal;
+}
+
+
+/* =========================================
+   CATEGORY COMBO BOX
+   ========================================= */
+
+#comboCategory {
+    -fx-background-color: #F8FAFF;
+
+    -fx-background-radius: 9px;
+
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 9px;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+
+    -fx-text-fill: #2E3445;
+}
+
+#comboCategory:hover {
+    -fx-border-color: #C6D3F0;
+}
+
+#comboCategory:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #5D7CFF;
+}
+
+
+/* ComboBox popup */
+
+#comboCategory .list-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #394257;
+    -fx-font-family: "Inter";
+    -fx-font-size: 12px;
+}
+
+#comboCategory .list-cell:hover {
+    -fx-background-color: #F2F5FF;
+}
+
+#comboCategory .list-cell:selected {
+    -fx-background-color: #E7EDFF;
+    -fx-text-fill: #3856D8;
+}
+
+
+/* =========================================
+   SHOW DATA BUTTON
+   ========================================= */
+
+#btnShowData {
+    -fx-background-color: #5D7CFF;
+    -fx-text-fill: #FFFFFF;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+
+    -fx-cursor: hand;
+}
+
+#btnShowData:hover {
+    -fx-background-color: #4A6BF5;
+}
+
+#btnShowData:pressed {
+    -fx-background-color: #3856D8;
+}
+
+
+/* =========================================
+   CUSTOMER TABLE
+   ========================================= */
+
+#TableCustomers {
+    -fx-background-color: #FFFFFF;
+
+    -fx-background-radius: 14px;
+
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 14px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(60, 80, 130, 0.08),
+            14,
+            0.12,
+            0,
+            4
+    );
+}
+
+
+/* =========================================
+   TABLE HEADER
+   ========================================= */
+
+#TableCustomers .column-header-background {
+    -fx-background-color: #F4F7FD;
+    -fx-background-radius: 14px 14px 0 0;
+}
+
+#TableCustomers .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+#TableCustomers .column-header .label {
+    -fx-text-fill: #536078;
+    -fx-font-family: "Inter";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================
+   TABLE ROWS
+   ========================================= */
+
+#TableCustomers .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent;
+}
+
+#TableCustomers .table-row-cell:odd {
+    -fx-background-color: #FAFCFF;
+}
+
+#TableCustomers .table-row-cell:hover {
+    -fx-background-color: #F2F5FF;
+}
+
+#TableCustomers .table-row-cell:selected {
+    -fx-background-color: #E7EDFF;
+}
+
+
+/* =========================================
+   TABLE CONTENT
+   ========================================= */
+
+#TableCustomers .table-cell {
+    -fx-text-fill: #394257;
+    -fx-font-family: "Inter";
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+    -fx-border-color: transparent;
+}
+
+
+/* =========================================
+   BOTTOM EXPORT BUTTONS
+   ========================================= */
+
+#btnExcel,
+#btnPDF {
+    -fx-font-family: "Inter";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+
+    -fx-cursor: hand;
+}
+
+
+/* =========================================
+   EXPORT TO EXCEL
+   ========================================= */
+
+#btnExcel {
+    -fx-background-color: #E1F6EA;
+    -fx-text-fill: #24945A;
+
+    -fx-border-color: #C8EBD7;
+    -fx-border-width: 1px;
+}
+
+#btnExcel:hover {
+    -fx-background-color: #D5F0E0;
+}
+
+#btnExcel:pressed {
+    -fx-background-color: #C8EBD7;
+}
+
+
+/* =========================================
+   GENERATE PDF
+   ========================================= */
+
+#btnPDF {
+    -fx-background-color: #E9EEFF;
+    -fx-text-fill: #4D67D9;
+
+    -fx-border-color: #D2DDF8;
+    -fx-border-width: 1px;
+}
+
+#btnPDF:hover {
+    -fx-background-color: #DDE6FF;
+}
+
+#btnPDF:pressed {
+    -fx-background-color: #D2DDF8;
+}

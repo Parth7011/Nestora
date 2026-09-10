@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="782.0" prefWidth="864.0" stylesheets="@Property.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Property.PropertyController">
+   <children>
+      <Pane layoutX="-31.0" layoutY="-20.0" prefHeight="797.0" prefWidth="1333.0" style="-fx-border-color: black;">
+         <children>
+            <Label layoutX="556.0" layoutY="35.0" prefHeight="26.0" prefWidth="180.0" text="List The Property">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtMob" layoutX="324.0" layoutY="142.0" />
+            <Button fx:id="btnFetch" layoutX="526.0" layoutY="143.0" mnemonicParsing="false" onAction="#doFetch" prefHeight="26.0" prefWidth="59.0" text="Fetch" />
+            <Label layoutX="324.0" layoutY="114.0" prefHeight="17.0" prefWidth="105.0" text="Mobile Number" />
+            <Label layoutX="698.0" layoutY="114.0" prefHeight="17.0" prefWidth="121.0" text="Listed property" />
+            <Pane layoutX="294.0" layoutY="182.0" prefHeight="238.0" prefWidth="746.0" style="-fx-border-color: black;">
+               <children>
+                  <TextField fx:id="txtAddr" layoutX="28.0" layoutY="60.0" prefHeight="26.0" prefWidth="327.0" />
+                  <TextField fx:id="txtArea" layoutX="390.0" layoutY="60.0" />
+                  <TextField fx:id="txtCity" layoutX="574.0" layoutY="60.0" />
+                  <TextField fx:id="txtSq" layoutX="44.0" layoutY="178.0" prefHeight="26.0" prefWidth="79.0" />
+                  <TextField fx:id="txtFront" layoutX="164.0" layoutY="178.0" prefHeight="26.0" prefWidth="79.0" />
+                  <TextField fx:id="txtRear" layoutX="278.0" layoutY="178.0" prefHeight="26.0" prefWidth="79.0" />
+                  <TextField fx:id="txtLeft" layoutX="422.0" layoutY="180.0" prefHeight="26.0" prefWidth="79.0" />
+                  <TextField fx:id="txtRight" layoutX="534.0" layoutY="180.0" prefHeight="26.0" prefWidth="79.0" />
+                  <TextField fx:id="txtDirection" layoutX="638.0" layoutY="180.0" prefHeight="26.0" prefWidth="79.0" />
+                  <Label layoutX="44.0" layoutY="141.0" prefHeight="17.0" prefWidth="89.0" text="Sqaure (Sq. Yd)" />
+                  <Label layoutX="180.0" layoutY="148.0" prefHeight="17.0" prefWidth="34.0" text="Front" />
+                  <Label layoutX="300.0" layoutY="148.0" prefHeight="17.0" prefWidth="34.0" text="Rear" />
+                  <Label layoutX="445.0" layoutY="150.0" prefHeight="17.0" prefWidth="34.0" text="Left" />
+                  <Label layoutX="550.0" layoutY="148.0" prefHeight="17.0" prefWidth="34.0" text="Right" />
+                  <Label layoutX="628.0" layoutY="148.0" prefHeight="10.0" prefWidth="89.0" text="Direction" />
+                  <Label layoutX="28.0" layoutY="32.0" prefHeight="17.0" prefWidth="121.0" text="Location/Address" />
+                  <Label layoutX="390.0" layoutY="32.0" prefHeight="17.0" prefWidth="89.0" text="Area" />
+                  <Label layoutX="574.0" layoutY="32.0" prefHeight="17.0" prefWidth="89.0" text="City" />
+               </children>
+            </Pane>
+            <Pane layoutX="1088.0" layoutY="182.0" prefHeight="238.0" prefWidth="195.0" style="-fx-border-color: black;">
+               <children>
+                  <Button fx:id="btnList" layoutX="40.0" layoutY="56.0" mnemonicParsing="false" onAction="#doList" prefHeight="26.0" prefWidth="105.0" text="List Now" />
+                  <Button fx:id="btnUpdate" layoutX="43.0" layoutY="115.0" mnemonicParsing="false" onAction="#doUpdate" prefHeight="26.0" prefWidth="105.0" text="Update Details" />
+                  <Button fx:id="btnRemove" layoutX="40.0" layoutY="174.0" mnemonicParsing="false" onAction="#doRemove" prefHeight="26.0" prefWidth="105.0" text="Remove Listing" />
+               </children>
+            </Pane>
+            <Pane layoutX="18.0" layoutY="182.0" prefHeight="576.0" prefWidth="258.0" style="-fx-border-color: black;">
+               <children>
+                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="200.0" layoutX="29.0" layoutY="46.0" stroke="BLACK" strokeType="INSIDE" width="200.0" />
+                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="200.0" layoutX="29.0" layoutY="312.0" stroke="BLACK" strokeType="INSIDE" width="200.0" />
+                  <Button fx:id="btnBrowse1" layoutX="95.0" layoutY="263.0" mnemonicParsing="false" onAction="#doBrowse1" text="Browse" />
+                  <Button fx:id="btnBrowse2" layoutX="95.0" layoutY="529.0" mnemonicParsing="false" onAction="#doBrowse2" text="Browse" />
+                  <ImageView fx:id="imgPrev1" fitHeight="200.0" fitWidth="200.0" layoutX="29.0" layoutY="46.0" pickOnBounds="true" />
+                  <ImageView fx:id="imgPrev2" fitHeight="200.0" fitWidth="200.0" layoutX="29.0" layoutY="312.0" pickOnBounds="true" />
+               </children>
+            </Pane>
+            <Label layoutX="83.0" layoutY="148.0" prefHeight="17.0" prefWidth="89.0" text="Property Pics" />
+            <Pane layoutX="294.0" layoutY="448.0" prefHeight="107.0" prefWidth="569.0" style="-fx-border-color: black;">
+               <children>
+                  <RadioButton fx:id="rdComm" layoutX="33.0" layoutY="53.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="121.0" text="Commercial">
+                     <toggleGroup>
+                        <ToggleGroup fx:id="propertyType" />
+                     </toggleGroup></RadioButton>
+                  <RadioButton fx:id="rdRes" layoutX="212.0" layoutY="50.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="99.0" text="Residential" toggleGroup="$propertyType" />
+                  <RadioButton fx:id="rdAgri" layoutX="382.0" layoutY="54.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="105.0" text="Agricultural" toggleGroup="$propertyType" />
+                  <Label layoutX="218.0" layoutY="14.0" prefHeight="17.0" prefWidth="99.0" text="Property Type" />
+               </children>
+            </Pane>
+            <Pane layoutX="888.0" layoutY="448.0" prefHeight="107.0" prefWidth="399.0" style="-fx-border-color: black;">
+               <children>
+                  <RadioButton fx:id="rdPlot" layoutX="56.0" layoutY="41.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="79.0" text="Plot">
+                     <toggleGroup>
+                        <ToggleGroup fx:id="constructionType" />
+                     </toggleGroup></RadioButton>
+                  <RadioButton fx:id="rdCons" layoutX="230.0" layoutY="41.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="105.0" text="Constructed" toggleGroup="$constructionType" />
+                  <Label layoutX="160.0" layoutY="14.0" text="Property Status" />
+               </children>
+            </Pane>
+            <Pane layoutX="293.0" layoutY="576.0" prefHeight="164.0" prefWidth="569.0" style="-fx-border-color: black;">
+               <children>
+                  <Label layoutX="63.0" layoutY="15.0" prefHeight="26.0" prefWidth="105.0" text="Approved By" />
+                  <Label layoutX="313.0" layoutY="15.0" prefHeight="26.0" prefWidth="131.0" text="Total Price Demanded" />
+                  <TextField fx:id="txtPrice" layoutX="313.0" layoutY="45.0" />
+                  <Label layoutX="63.0" layoutY="82.0" prefHeight="26.0" prefWidth="89.0" text="Other Info" />
+                  <TextField fx:id="txtInfo" layoutX="63.0" layoutY="114.0" prefHeight="26.0" prefWidth="411.0" />
+                  <ComboBox fx:id="comboApproved" layoutX="63.0" layoutY="46.0" prefWidth="150.0" />
+               </children>
+            </Pane>
+            <ComboBox fx:id="comboProp" editable="true" layoutX="698.0" layoutY="142.0" onAction="#doShowProperty" prefWidth="150.0" promptText="Search Prop" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

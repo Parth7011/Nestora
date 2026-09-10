@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="654.0" prefWidth="637.0" stylesheets="@Deals.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Deals.DealsController">
+   <children>
+      <Pane layoutX="16.0" layoutY="13.0" prefHeight="631.0" prefWidth="608.0">
+         <children>
+            <Label layoutX="213.0" layoutY="13.0" prefHeight="28.0" prefWidth="154.0" text="Finalized Deals">
+               <font>
+                  <Font size="23.0" />
+               </font>
+            </Label>
+            <Pane layoutX="11.0" layoutY="47.0" prefHeight="141.0" prefWidth="580.0" style="-fx-border-color: black;">
+               <children>
+                  <Label layoutX="18.0" layoutY="12.0" prefHeight="17.0" prefWidth="66.0" text="Property Id" />
+                  <Label layoutX="16.0" layoutY="72.0" prefHeight="17.0" prefWidth="66.0" text="Seller Name" />
+                  <Label layoutX="302.0" layoutY="72.0" prefHeight="17.0" prefWidth="121.0" text="Seller Mobile Number" />
+                  <Button fx:id="btnFetch" layoutX="321.0" layoutY="15.0" mnemonicParsing="false" onAction="#doFetch" text="Fetch Details" />
+                  <TextField fx:id="txtPropertyId" layoutX="18.0" layoutY="39.0" />
+                  <TextField fx:id="txtSeller" layoutX="17.0" layoutY="93.0" />
+                  <TextField fx:id="txtSellerMob" layoutX="298.0" layoutY="93.0" />
+               </children>
+            </Pane>
+            <Pane layoutX="10.0" layoutY="197.0" prefHeight="161.0" prefWidth="584.0" style="-fx-border-color: black;">
+               <children>
+                  <Label layoutX="27.0" layoutY="17.0" prefHeight="17.0" prefWidth="75.0" text="Buyer Name" />
+                  <Label layoutX="28.0" layoutY="89.0" prefHeight="17.0" prefWidth="111.0" text="Final Deal Amount" />
+                  <Label layoutX="406.0" layoutY="19.0" prefHeight="17.0" prefWidth="121.0" text="Buyer Mobile Number" />
+                  <Label layoutX="237.0" layoutY="89.0" prefHeight="17.0" prefWidth="111.0" text="Down Payment" />
+                  <Label layoutX="421.0" layoutY="90.0" prefHeight="17.0" prefWidth="75.0" text="Deal Date" />
+                  <TextField fx:id="txtBuyer" layoutX="22.0" layoutY="38.0" prefHeight="26.0" prefWidth="184.0" />
+                  <TextField fx:id="txtFinalDeal" layoutX="22.0" layoutY="112.0" />
+                  <TextField fx:id="txtDownPay" layoutX="217.0" layoutY="113.0" />
+                  <TextField fx:id="txtBuyerMob" layoutX="392.0" layoutY="38.0" />
+                  <DatePicker fx:id="dateDeal" layoutX="407.0" layoutY="112.0" prefHeight="26.0" prefWidth="152.0" />
+               </children>
+            </Pane>
+            <Pane layoutX="12.0" layoutY="370.0" prefHeight="193.0" prefWidth="582.0" style="-fx-border-color: black;">
+               <children>
+                  <DatePicker fx:id="dateReg" layoutX="14.0" layoutY="37.0" prefHeight="26.0" prefWidth="171.0" />
+                  <Label layoutX="15.0" layoutY="12.0" prefHeight="21.0" prefWidth="94.0" text="Registry Date" />
+                  <Label layoutX="13.0" layoutY="85.0" prefHeight="21.0" prefWidth="111.0" text="Total Commission" />
+                  <TextField fx:id="txtAdvReceive" layoutX="205.0" layoutY="114.0" prefHeight="26.0" prefWidth="140.0" />
+                  <Label layoutX="219.0" layoutY="86.0" prefHeight="21.0" prefWidth="118.0" text="Advanced Received" />
+                  <TextField fx:id="txtTotalComm" layoutX="9.0" layoutY="116.0" prefHeight="26.0" prefWidth="140.0" />
+                  <Label layoutX="427.0" layoutY="85.0" prefHeight="21.0" prefWidth="118.0" text="Balance" />
+                  <TextField fx:id="txtBalance" layoutX="403.0" layoutY="114.0" prefHeight="26.0" prefWidth="140.0" />
+                  <Label layoutX="14.0" layoutY="151.0" prefHeight="21.0" prefWidth="83.0" text="Deal Status" />
+                  <RadioButton fx:id="radOngoing" layoutX="146.0" layoutY="153.0" mnemonicParsing="false" text="Ongoing">
+                     <toggleGroup>
+                        <ToggleGroup fx:id="Deal" />
+                     </toggleGroup>
+                  </RadioButton>
+                  <RadioButton fx:id="radCompleted" layoutX="266.0" layoutY="152.0" mnemonicParsing="false" text="Completed" toggleGroup="$Deal" />
+                  <RadioButton fx:id="radCancelled" layoutX="395.0" layoutY="153.0" mnemonicParsing="false" text="Cancelled" toggleGroup="$Deal" />
+               </children>
+            </Pane>
+            <Button fx:id="btnSave"
+                    layoutX="227.0"
+                    layoutY="581.0"
+                    mnemonicParsing="false"
+                    onAction="#doSave"
+                    prefWidth="90.0"
+                    text="Save" />
+
+            <Button fx:id="btnModify"
+                    layoutX="327.0"
+                    layoutY="580.0"
+                    mnemonicParsing="false"
+                    onAction="#doModify"
+                    prefWidth="90.0"
+                    text="Modify" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

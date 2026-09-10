@@ -1,0 +1,262 @@
+/* =========================================
+   PROPERTY FINDER
+   ========================================= */
+
+.root {
+    -fx-font-family: "Inter";
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #F5F8FF,
+            #EEF3FF
+    );
+}
+
+
+/* =========================================
+   Main Pane
+   ========================================= */
+
+AnchorPane > Pane {
+    -fx-background-color: transparent;
+}
+
+
+/* =========================================
+   Page Title
+   ========================================= */
+
+Label {
+    -fx-font-family: "Inter";
+    -fx-text-fill: #68748A;
+    -fx-font-size: 13px;
+}
+
+Label[text="Property Finder"] {
+    -fx-text-fill: #2E3445;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================
+   Search / Filter Card
+   ========================================= */
+
+Pane[layoutX="41.0"][layoutY="69.0"] {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(60, 80, 130, 0.10),
+            18,
+            0.15,
+            0,
+            5
+    );
+}
+
+
+/* =========================================
+   Filter Labels
+   ========================================= */
+
+Pane[layoutX="41.0"][layoutY="69.0"] Label {
+    -fx-text-fill: #68748A;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================
+   Text Fields
+   ========================================= */
+
+TextField {
+    -fx-background-color: #F9FBFF;
+
+    -fx-background-radius: 9px;
+    -fx-border-color: #DCE5F5;
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+
+    -fx-padding: 0 11px;
+
+    -fx-text-fill: #2E3445;
+    -fx-prompt-text-fill: #A4AEC0;
+
+    -fx-font-size: 13px;
+}
+
+TextField:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #5D7CFF;
+    -fx-border-width: 1.5px;
+}
+
+
+/* =========================================
+   Combo Boxes
+   ========================================= */
+
+ComboBox {
+    -fx-background-color: #F9FBFF;
+
+    -fx-background-radius: 9px;
+    -fx-border-color: #DCE5F5;
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+
+    -fx-font-size: 13px;
+}
+
+ComboBox:hover {
+    -fx-border-color: #B9C9EF;
+}
+
+ComboBox:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #5D7CFF;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2E3445;
+}
+
+
+/* =========================================
+   Find Button
+   ========================================= */
+
+#btnFind {
+    -fx-background-color: #5D7CFF;
+    -fx-text-fill: #FFFFFF;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 9px;
+    -fx-border-radius: 9px;
+
+    -fx-padding: 8px 18px;
+
+    -fx-cursor: hand;
+}
+
+#btnFind:hover {
+    -fx-background-color: #4A6BF5;
+}
+
+#btnFind:pressed {
+    -fx-background-color: #3856D8;
+}
+
+
+/* =========================================
+   Property Table
+   ========================================= */
+
+#TableProperty {
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 14px;
+
+    -fx-background-radius: 14px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(60, 80, 130, 0.08),
+            16,
+            0.12,
+            0,
+            4
+    );
+}
+
+
+/* =========================================
+   Table Header
+   ========================================= */
+
+#TableProperty .column-header-background {
+    -fx-background-color: #F4F7FD;
+    -fx-background-radius: 14px 14px 0 0;
+}
+
+#TableProperty .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+#TableProperty .column-header .label {
+    -fx-text-fill: #536078;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================
+   Table Rows
+   ========================================= */
+
+#TableProperty .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent;
+    -fx-cell-size: 38px;
+}
+
+#TableProperty .table-row-cell:odd {
+    -fx-background-color: #FAFCFF;
+}
+
+#TableProperty .table-row-cell:hover {
+    -fx-background-color: #F0F4FF;
+}
+
+#TableProperty .table-row-cell:selected {
+    -fx-background-color: #E5ECFF;
+}
+
+#TableProperty .table-cell {
+    -fx-text-fill: #394257;
+    -fx-font-size: 12px;
+    -fx-border-color: transparent;
+}
+
+
+/* =========================================
+   Create PDF Button
+   ========================================= */
+
+#btnPDF {
+    -fx-background-color: #EAF0FF;
+    -fx-text-fill: #4D67D9;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 9px;
+    -fx-border-color: #D3DEFA;
+    -fx-border-width: 1px;
+    -fx-border-radius: 9px;
+
+    -fx-cursor: hand;
+}
+
+#btnPDF:hover {
+    -fx-background-color: #DDE7FF;
+    -fx-border-color: #C3D1F4;
+}
+
+#btnPDF:pressed {
+    -fx-background-color: #D1DCFA;
+}

@@ -1,0 +1,278 @@
+/* =========================================================
+   ANALYTICS PAGE
+   ========================================================= */
+
+.root {
+    -fx-font-family: "Inter";
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #F5F8FF,
+            #EEF3FF
+    );
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+   ========================================================= */
+
+AnchorPane > Pane {
+    -fx-background-color: transparent;
+}
+
+
+/* =========================================================
+   LABELS
+   ========================================================= */
+
+Label {
+    -fx-font-family: "Inter";
+    -fx-text-fill: #536078;
+    -fx-font-weight: normal;
+}
+
+
+/* Page Title */
+Label[text="Property Management Statistics"] {
+    -fx-text-fill: #2E3445;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+
+/* Chart Titles */
+Pane Label {
+    -fx-text-fill: #536078;
+    -fx-font-family: "Inter";
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+}
+
+
+/* =========================================================
+   CHART CARDS
+   ========================================================= */
+
+Pane[layoutX="50.0"][layoutY="91.0"],
+Pane[layoutX="480.0"][layoutY="91.0"],
+Pane[layoutX="50.0"][layoutY="359.0"],
+Pane[layoutX="418.0"][layoutY="359.0"] {
+
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #DCE5F5;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(45, 65, 110, 0.10),
+            18,
+            0.15,
+            0,
+            6
+    );
+}
+
+
+/* =========================================================
+   PIE CHARTS
+   ========================================================= */
+
+#chartPropertyStatus,
+#chartPropertyType,
+#chartDealStatus {
+
+    -fx-background-color: transparent;
+}
+
+
+/* Pie Chart Legend */
+#chartPropertyStatus .chart-legend,
+#chartPropertyType .chart-legend,
+#chartDealStatus .chart-legend {
+
+    -fx-background-color: transparent;
+    -fx-padding: 5px;
+}
+
+
+/* Pie Chart Legend Text */
+#chartPropertyStatus .chart-legend-item,
+#chartPropertyType .chart-legend-item,
+#chartDealStatus .chart-legend-item {
+
+    -fx-text-fill: #536078;
+    -fx-font-family: "Inter";
+    -fx-font-size: 11px;
+}
+
+
+/* =========================================================
+   BAR CHART
+   ========================================================= */
+
+#chartDealsCity {
+
+    -fx-background-color: transparent;
+}
+
+
+/* Bar Chart Plot Background */
+#chartDealsCity .chart-plot-background {
+    -fx-background-color: #FFFFFF;
+}
+
+
+/* Remove unnecessary chart border */
+#chartDealsCity {
+    -fx-border-color: transparent;
+}
+
+
+/* Grid Lines */
+#chartDealsCity .chart-horizontal-grid-lines,
+#chartDealsCity .chart-vertical-grid-lines {
+
+    -fx-stroke: #E8EDF7;
+    -fx-stroke-width: 1px;
+}
+
+
+/* =========================================================
+   BAR CHART AXES
+   ========================================================= */
+
+#xAxis,
+#yAxis {
+
+    -fx-tick-label-fill: #7A8599;
+    -fx-tick-label-font-family: "Inter";
+    -fx-tick-label-font-size: 11px;
+}
+
+
+/* Axis Labels */
+#xAxis .axis-label,
+#yAxis .axis-label {
+
+    -fx-text-fill: #536078;
+    -fx-font-family: "Inter";
+    -fx-font-size: 11px;
+}
+
+
+/* Axis Lines */
+#xAxis .axis-line,
+#yAxis .axis-line {
+
+    -fx-stroke: #DCE5F5;
+}
+
+
+/* Tick Marks */
+#xAxis .tick-mark,
+#yAxis .tick-mark {
+
+    -fx-stroke: #DCE5F5;
+}
+
+
+/* =========================================================
+   BAR CHART SERIES
+   ========================================================= */
+
+#chartDealsCity .default-color0.chart-bar {
+    -fx-background-color: #5D7CFF;
+    -fx-background-radius: 5px 5px 0 0;
+}
+
+#chartDealsCity .default-color0.chart-bar:hover {
+    -fx-background-color: #4A6BF5;
+}
+
+
+/* =========================================================
+   PIE CHART SLICES
+   ========================================================= */
+
+/* Primary */
+#chartPropertyStatus .default-color0.chart-pie,
+#chartPropertyType .default-color0.chart-pie,
+#chartDealStatus .default-color0.chart-pie {
+    -fx-pie-color: #5D7CFF;
+}
+
+/* Secondary */
+#chartPropertyStatus .default-color1.chart-pie,
+#chartPropertyType .default-color1.chart-pie,
+#chartDealStatus .default-color1.chart-pie {
+    -fx-pie-color: #B6B4FF;
+}
+
+/* Third */
+#chartPropertyStatus .default-color2.chart-pie,
+#chartPropertyType .default-color2.chart-pie,
+#chartDealStatus .default-color2.chart-pie {
+    -fx-pie-color: #C6DBFF;
+}
+
+/* Fourth */
+#chartPropertyStatus .default-color3.chart-pie,
+#chartPropertyType .default-color3.chart-pie,
+#chartDealStatus .default-color3.chart-pie {
+    -fx-pie-color: #DFF8FF;
+}
+
+/* Fifth */
+#chartPropertyStatus .default-color4.chart-pie,
+#chartPropertyType .default-color4.chart-pie,
+#chartDealStatus .default-color4.chart-pie {
+    -fx-pie-color: #FFD9E8;
+}
+
+
+/* =========================================================
+   PIE CHART LABELS
+   ========================================================= */
+
+#chartPropertyStatus .chart-pie-label,
+#chartPropertyType .chart-pie-label,
+#chartDealStatus .chart-pie-label {
+
+    -fx-fill: #394257;
+    -fx-font-family: "Inter";
+    -fx-font-size: 10px;
+}
+
+
+/* Pie Chart Label Lines */
+#chartPropertyStatus .chart-pie-label-line,
+#chartPropertyType .chart-pie-label-line,
+#chartDealStatus .chart-pie-label-line {
+
+    -fx-stroke: #BFC9DD;
+}
+
+
+/* =========================================================
+   SUBTLE HOVER EFFECT FOR CARDS
+   ========================================================= */
+
+Pane[layoutX="50.0"][layoutY="91.0"]:hover,
+Pane[layoutX="480.0"][layoutY="91.0"]:hover,
+Pane[layoutX="50.0"][layoutY="359.0"]:hover,
+Pane[layoutX="418.0"][layoutY="359.0"]:hover {
+
+    -fx-border-color: #C6D3F0;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(45, 65, 110, 0.14),
+            20,
+            0.15,
+            0,
+            7
+    );
+}

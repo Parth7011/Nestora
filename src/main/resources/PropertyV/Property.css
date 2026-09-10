@@ -1,0 +1,620 @@
+/* =========================================================
+   NESTORA - PROPERTY PAGE
+   macOS / iOS inspired SaaS UI
+   ========================================================= */
+
+
+/* =========================================================
+   PAGE BACKGROUND
+   ========================================================= */
+
+.root {
+    -fx-font-family: "Inter";
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #EEF3FF 0%,
+            #F6F8FC 48%,
+            #FFFFFF 100%
+    );
+}
+
+AnchorPane {
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #EEF3FF 0%,
+            #F6F8FC 48%,
+            #FFFFFF 100%
+    );
+}
+
+
+/* =========================================================
+   REMOVE OLD BLACK BORDERS
+   ========================================================= */
+
+AnchorPane > Pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent !important;
+}
+
+
+/* =========================================================
+   MAIN PAGE TITLE
+   ========================================================= */
+
+Label[text="List The Property"] {
+    -fx-font-family: "Inter";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #26324A;
+}
+
+
+/* =========================================================
+   GENERAL LABELS
+   ========================================================= */
+
+Label {
+    -fx-font-family: "Inter";
+    -fx-text-fill: #556176;
+    -fx-font-size: 13px;
+}
+
+Label[text="Mobile Number"],
+Label[text="Listed property"],
+Label[text="Property Pics"],
+Label[text="Location/Address"],
+Label[text="Area"],
+Label[text="City"],
+Label[text="Sqaure (Sq. Yd)"],
+Label[text="Front"],
+Label[text="Rear"],
+Label[text="Left"],
+Label[text="Right"],
+Label[text="Direction"],
+Label[text="Property Type"],
+Label[text="Property Status"],
+Label[text="Approved By"],
+Label[text="Total Price Demanded"],
+Label[text="Other Info"] {
+    -fx-font-weight: 600;
+    -fx-text-fill: #68758A;
+}
+
+
+/* =========================================================
+   PROPERTY INFORMATION CARD
+   ========================================================= */
+
+Pane[layoutX="294.0"][layoutY="182.0"] {
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #DCE4F3 !important;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(57, 76, 120, 0.12),
+            25,
+            0.18,
+            0,
+            7
+    );
+}
+
+
+/* =========================================================
+   ACTION CARD
+   ========================================================= */
+
+Pane[layoutX="1088.0"][layoutY="182.0"] {
+    -fx-background-color: rgba(255, 255, 255, 0.97);
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #DCE4F3 !important;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(57, 76, 120, 0.12),
+            25,
+            0.18,
+            0,
+            7
+    );
+}
+
+
+/* =========================================================
+   IMAGE CARD
+   ========================================================= */
+
+Pane[layoutX="18.0"][layoutY="182.0"] {
+    -fx-background-color: rgba(255, 255, 255, 0.97);
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #DCE4F3 !important;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(57, 76, 120, 0.12),
+            25,
+            0.18,
+            0,
+            7
+    );
+}
+
+
+/* =========================================================
+   PROPERTY TYPE CARD
+   ========================================================= */
+
+Pane[layoutX="294.0"][layoutY="448.0"] {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #DCE4F3 !important;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(57, 76, 120, 0.09),
+            20,
+            0.15,
+            0,
+            5
+    );
+}
+
+
+/* =========================================================
+   PROPERTY STATUS CARD
+   ========================================================= */
+
+Pane[layoutX="888.0"][layoutY="448.0"] {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #DCE4F3 !important;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(57, 76, 120, 0.09),
+            20,
+            0.15,
+            0,
+            5
+    );
+}
+
+
+/* =========================================================
+   BOTTOM DETAILS CARD
+   ========================================================= */
+
+Pane[layoutX="293.0"][layoutY="576.0"] {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 18px;
+
+    -fx-border-color: #DCE4F3 !important;
+    -fx-border-width: 1px;
+    -fx-border-radius: 18px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(57, 76, 120, 0.09),
+            20,
+            0.15,
+            0,
+            5
+    );
+}
+
+
+/* =========================================================
+   TEXT FIELDS
+   ========================================================= */
+
+TextField {
+    -fx-background-color: #F8FAFD;
+
+    -fx-background-radius: 11px;
+    -fx-border-radius: 11px;
+
+    -fx-border-color: #D8E1F0;
+    -fx-border-width: 1px;
+
+    -fx-padding: 8px 12px;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #2F394D;
+    -fx-prompt-text-fill: #9AA5B7;
+}
+
+
+/* Hover */
+
+TextField:hover {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #BCC9DE;
+}
+
+
+/* Focus */
+
+TextField:focused {
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #5D7CFF;
+    -fx-border-width: 1.5px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(93, 124, 255, 0.18),
+            10,
+            0.2,
+            0,
+            2
+    );
+}
+
+
+/* =========================================================
+   MOBILE NUMBER
+   ========================================================= */
+
+#txtMob {
+    -fx-pref-width: 185px;
+}
+
+
+/* =========================================================
+   COMBO BOX
+   ========================================================= */
+
+ComboBox {
+    -fx-background-color: #F8FAFD;
+
+    -fx-background-radius: 11px;
+    -fx-border-radius: 11px;
+
+    -fx-border-color: #D8E1F0;
+    -fx-border-width: 1px;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+
+    -fx-text-fill: #30394D;
+}
+
+
+/* Hover */
+
+ComboBox:hover {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #BCC9DE;
+}
+
+
+/* Focus */
+
+ComboBox:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #5D7CFF;
+    -fx-border-width: 1.5px;
+}
+
+
+/* Combo box text */
+
+ComboBox .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #30394D;
+}
+
+
+/* Arrow */
+
+ComboBox .arrow-button {
+    -fx-background-color: transparent;
+}
+
+ComboBox .arrow {
+    -fx-background-color: #738098;
+}
+
+
+/* =========================================================
+   SEARCH PROPERTY COMBO BOX
+   ========================================================= */
+
+#comboProp {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D3DDF0;
+    -fx-pref-width: 150px;
+}
+
+
+/* =========================================================
+   BUTTON BASE
+   ========================================================= */
+
+Button {
+    -fx-background-color: #5D7CFF;
+
+    -fx-background-radius: 11px;
+    -fx-border-radius: 11px;
+
+    -fx-border-color: transparent;
+
+    -fx-text-fill: #FFFFFF;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+
+    -fx-padding: 8px 14px;
+
+    -fx-cursor: hand;
+}
+
+
+/* Hover */
+
+Button:hover {
+    -fx-background-color: #4F70F5;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(93, 124, 255, 0.22),
+            10,
+            0.15,
+            0,
+            3
+    );
+}
+
+
+/* Press */
+
+Button:pressed {
+    -fx-background-color: #3F5ED8;
+}
+
+
+/* =========================================================
+   FETCH BUTTON
+   ========================================================= */
+
+#btnFetch {
+    -fx-min-width: 72px;
+    -fx-pref-width: 72px;
+
+    -fx-background-color: #5D7CFF;
+}
+
+#btnFetch:hover {
+    -fx-background-color: #4F70F5;
+}
+
+
+/* =========================================================
+   LIST NOW
+   ========================================================= */
+
+#btnList {
+    -fx-min-width: 120px;
+    -fx-pref-width: 120px;
+
+    -fx-background-color: #5D7CFF;
+}
+
+#btnList:hover {
+    -fx-background-color: #4F70F5;
+}
+
+
+/* =========================================================
+   UPDATE BUTTON
+   ========================================================= */
+
+#btnUpdate {
+    -fx-min-width: 120px;
+    -fx-pref-width: 120px;
+
+    -fx-background-color: #EEF2FF;
+
+    -fx-border-color: #D9E1FF;
+    -fx-border-width: 1px;
+
+    -fx-text-fill: #4C65D7;
+}
+
+#btnUpdate:hover {
+    -fx-background-color: #E3E9FF;
+    -fx-border-color: #C8D4FF;
+}
+
+
+/* =========================================================
+   REMOVE BUTTON
+   ========================================================= */
+
+#btnRemove {
+    -fx-min-width: 120px;
+    -fx-pref-width: 120px;
+
+    -fx-background-color: #FFF1F3;
+
+    -fx-border-color: #FFD9DF;
+    -fx-border-width: 1px;
+
+    -fx-text-fill: #D95268;
+}
+
+#btnRemove:hover {
+    -fx-background-color: #FFE5E9;
+    -fx-border-color: #FFC6CF;
+}
+
+
+/* =========================================================
+   BROWSE BUTTONS
+   ========================================================= */
+
+#btnBrowse1,
+#btnBrowse2 {
+    -fx-min-width: 80px;
+    -fx-pref-width: 80px;
+
+    -fx-background-color: #EEF2FF;
+
+    -fx-border-color: #D9E1FF;
+    -fx-border-width: 1px;
+
+    -fx-text-fill: #4C65D7;
+}
+
+#btnBrowse1:hover,
+#btnBrowse2:hover {
+    -fx-background-color: #E2E8FF;
+}
+
+
+/* =========================================================
+   RADIO BUTTONS
+   ========================================================= */
+
+RadioButton {
+    -fx-font-family: "Inter";
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+
+    -fx-text-fill: #505C70;
+}
+
+
+/* Radio circle */
+
+RadioButton .radio {
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #BFCADF;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 50%;
+}
+
+
+/* Hover */
+
+RadioButton:hover .radio {
+    -fx-border-color: #7B94F8;
+}
+
+
+/* Selected */
+
+RadioButton:selected .radio {
+    -fx-background-color: #5D7CFF;
+    -fx-border-color: #5D7CFF;
+}
+
+
+/* Inner dot */
+
+RadioButton:selected .dot {
+    -fx-background-color: #FFFFFF;
+}
+
+
+/* =========================================================
+   IMAGE PLACEHOLDERS
+   ========================================================= */
+
+Rectangle {
+    -fx-fill: #F8FAFD;
+
+    -fx-stroke: #DCE4F1;
+    -fx-stroke-width: 1px;
+
+    -fx-arc-width: 14px;
+    -fx-arc-height: 14px;
+}
+
+
+/* =========================================================
+   IMAGE VIEWS
+   ========================================================= */
+
+#imgPrev1,
+#imgPrev2 {
+    -fx-background-color: transparent;
+}
+
+
+/* =========================================================
+   PROPERTY SEARCH
+   ========================================================= */
+
+#comboProp .list-cell {
+    -fx-text-fill: #30394D;
+}
+
+
+/* =========================================================
+   SUBTLE MACOS-STYLE SELECTION
+   ========================================================= */
+
+.combo-box-popup .list-view {
+    -fx-background-color: #FFFFFF;
+
+    -fx-border-color: #DCE4F1;
+    -fx-border-radius: 10px;
+
+    -fx-background-radius: 10px;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(40, 60, 100, 0.15),
+            18,
+            0.15,
+            0,
+            5
+    );
+}
+
+.combo-box-popup .list-cell {
+    -fx-padding: 8px 12px;
+    -fx-font-family: "Inter";
+    -fx-text-fill: #3B4558;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #EEF2FF;
+    -fx-text-fill: #405BD0;
+}
+
+
+/* =========================================================
+   FOCUS CLEANUP
+   ========================================================= */
+
+Button:focused {
+    -fx-background-insets: 0;
+}
+
+RadioButton:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}

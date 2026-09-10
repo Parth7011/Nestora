@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="697.0" prefWidth="787.0" stylesheets="@BrowseProperties.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="BrowseProperties.BrowsePropertiesController">
+   <children>
+      <Pane layoutX="14.0" layoutY="14.0" prefHeight="662.0" prefWidth="758.0">
+         <children>
+            <Label layoutX="273.0" layoutY="14.0" prefHeight="31.0" prefWidth="152.0" text="Property Finder">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Label>
+            <TableView fx:id="TableProperty" layoutX="45.0" layoutY="294.0" prefHeight="307.0" prefWidth="663.0" />
+            <Button fx:id="btnPDF" layoutX="333.0" layoutY="615.0" mnemonicParsing="false" onAction="#doGenPDF" prefHeight="26.0" prefWidth="91.0" text="Create PDF" />
+            <Pane layoutX="41.0" layoutY="69.0" prefHeight="208.0" prefWidth="677.0" >
+               <children>
+                  <ComboBox fx:id="comboCity" layoutX="22.0" layoutY="39.0" prefWidth="150.0" />
+                  <TextField fx:id="txtMInRange" layoutX="22.0" layoutY="116.0" />
+                  <Label layoutX="69.0" layoutY="9.0" prefHeight="26.0" prefWidth="41.0" text="City" />
+                  <Label layoutX="60.0" layoutY="79.0" prefHeight="26.0" prefWidth="74.0" text="Min Range" />
+                  <ComboBox fx:id="comboArea" layoutX="221.0" layoutY="39.0" prefWidth="150.0" />
+                  <Label layoutX="276.0" layoutY="9.0" prefHeight="26.0" prefWidth="41.0" text="Area" />
+                  <Label layoutX="479.0" layoutY="9.0" prefHeight="26.0" prefWidth="91.0" text="Property Type" />
+                  <Button fx:id="btnFind" layoutX="242.0" layoutY="168.0" mnemonicParsing="false" onAction="#doFind" prefHeight="26.0" prefWidth="108.0" text="Find &amp; Show" />
+                  <ComboBox fx:id="comboPropType" layoutX="459.0" layoutY="39.0" prefWidth="150.0" />
+                  <Label layoutX="266.0" layoutY="79.0" prefHeight="26.0" prefWidth="74.0" text="Max Range" />
+                  <Label layoutX="479.0" layoutY="79.0" prefHeight="26.0" prefWidth="108.0" text="Construction Type" />
+                  <ComboBox fx:id="comboConsType" layoutX="459.0" layoutY="116.0" prefWidth="150.0" />
+               </children>
+            </Pane>
+            <TextField fx:id="txtMaxRange" layoutX="269.0" layoutY="183.0" />
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

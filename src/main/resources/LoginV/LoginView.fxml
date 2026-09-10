@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="736.0" prefWidth="1019.0" stylesheets="@Login.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Login.LoginController">
+   <children>
+      <!-- Left Side - Branding with Full Image -->
+      <Pane layoutX="0.0" layoutY="0.0" prefHeight="750.0" prefWidth="540.0" styleClass="left-panel">
+         <children>
+            <ImageView fx:id="imgPrev1" fitHeight="751.0" fitWidth="500.0" layoutX="0.0" layoutY="0.0" pickOnBounds="true" preserveRatio="false">
+               <image>
+                  <Image url="@Nestora.jpg" />
+               </image>
+            </ImageView>
+            <Label layoutX="180.0" layoutY="54.0" prefHeight="88.0" prefWidth="168.0" text="NESTORA">
+               <font>
+                  <Font size="35.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+
+      <!-- Right Side - Login Form -->
+      <Pane layoutX="500.0" layoutY="0.0" prefHeight="751.0" prefWidth="519.0" styleClass="right-panel">
+         <children>
+            <Label layoutX="140.0" layoutY="105.0" prefHeight="44.0" prefWidth="255.0" styleClass="login-title" text="Welcome Back ">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <Label layoutX="197.0" layoutY="151.0" styleClass="login-subtitle" text="Login to your account">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+
+            <!-- Username Field -->
+            <Label layoutX="60.0" layoutY="220.0" styleClass="form-label" text="Username">
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtUser" layoutX="60.0" layoutY="250.0" prefHeight="45.0" prefWidth="380.0" promptText="Enter your username" styleClass="text-field-custom" />
+
+            <!-- Password Field -->
+            <Label layoutX="60.0" layoutY="320.0" styleClass="form-label" text="Password">
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <PasswordField fx:id="txtPass" layoutX="60.0" layoutY="350.0" prefHeight="45.0" prefWidth="380.0" promptText="Enter your password" styleClass="text-field-custom" />
+
+            <!-- Login Button -->
+            <Button fx:id="btnLogin" layoutX="60.0" layoutY="430.0" onAction="#doLogin" prefHeight="50.0" prefWidth="380.0" styleClass="login-button" text="Login">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+
+            <!-- Footer Text -->
+            <Label layoutX="264.0" layoutY="668.0" styleClass="footer-text" text="Manage Properties • Customers • Deals">
+               <font>
+                  <Font size="12.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
