@@ -85,7 +85,7 @@ public class DealsController {
 
                     "SELECT p.mobile, c.cname, d.* " +
                             "FROM properties p " +
-                            "INNER JOIN customer c " +
+                            "INNER JOIN Customer c " +
                             "ON p.mobile=c.mobile " +
                             "LEFT JOIN Deals d " +
                             "ON p.rid=d.rid " +
