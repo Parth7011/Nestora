@@ -1,5 +1,6 @@
 package Login;
 
+import Utils.WindowManager;
 import java.net.URL;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
@@ -75,7 +76,7 @@ public class LoginController {
                 Stage stage = (Stage) btnLogin.getScene().getWindow();
 
                 stage.setScene(scene);
-                stage.setTitle("RealtyCore");
+                stage.setTitle(WindowManager.APP_NAME);
                 stage.show();
 
             } else {

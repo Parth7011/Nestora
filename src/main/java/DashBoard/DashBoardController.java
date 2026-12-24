@@ -94,6 +94,7 @@ public class DashBoardController {
 
             Stage stage = new Stage();
 
+            stage.setTitle(WindowManager.APP_NAME);
             stage.setScene(new Scene(root));
             stage.show();
 

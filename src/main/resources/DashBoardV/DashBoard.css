@@ -29,7 +29,11 @@ Pane > Label {
     -fx-border-color: #A9BAF6;
     -fx-effect: dropshadow(gaussian, rgba(69, 100, 217, 0.17), 16, 0, 0, 5);
 }
-.card-button { -fx-pref-width: 150; -fx-pref-height: 36; }
+.card-button, .logout-button { -fx-pref-width: 150; -fx-pref-height: 36; }
+
+.card > ImageView {
+    -fx-effect: dropshadow(gaussian, rgba(29, 35, 50, 0.32), 7, 0.06, 0, 4);
+}
 
 Pane > Button {
     -fx-background-color: #4564D9;
@@ -56,3 +60,4 @@ Pane > Button:focused {
 }
 #btnLogout:hover { -fx-background-color: #FFDCE3; }
 #btnLogout:pressed { -fx-background-color: #FFCDD7; }
+#btnLogout:focused { -fx-border-color: #AC2439; }

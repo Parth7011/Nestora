@@ -6,11 +6,12 @@
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="620.0" prefWidth="920.0" stylesheets="@DashBoard.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="DashBoard.DashBoardController">
-   <children>
-      <Pane layoutX="16.0" layoutY="20.0" prefHeight="580.0" prefWidth="888.0" styleClass="content-pane">
+<AnchorPane prefHeight="536.0" prefWidth="920.0" stylesheets="@DashBoard.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="DashBoard.DashBoardController">
+   <StackPane AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+      <Pane prefHeight="496.0" maxHeight="496.0" prefWidth="866.0" maxWidth="866.0" styleClass="content-pane">
          <children>
 
             <Label layoutX="216.0" layoutY="0.0" prefHeight="50.0" prefWidth="434.0" styleClass="dashboard-title" text="Admin DashBoard">
@@ -22,7 +23,7 @@
             <!-- Row 1 -->
             <Pane layoutX="12.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
                <children>
-                  <ImageView fx:id="ImgCust" fitHeight="115.0" fitWidth="150.0" layoutX="45.0" layoutY="20.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fx:id="ImgCust" fitHeight="94.0" fitWidth="94.0" layoutX="53.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@customer.png" />
                      </image>
@@ -33,7 +34,7 @@
 
             <Pane layoutX="226.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
                <children>
-                  <ImageView fx:id="ImgProperty" fitHeight="115.0" fitWidth="150.0" layoutX="46.0" layoutY="26.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fx:id="ImgProperty" fitHeight="94.0" fitWidth="94.0" layoutX="53.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@property.png" />
                      </image>
@@ -44,7 +45,7 @@
 
             <Pane layoutX="440.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
                <children>
-                  <ImageView fx:id="Imgdeals" fitHeight="115.0" fitWidth="150.0" layoutX="45.0" layoutY="23.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fx:id="Imgdeals" fitHeight="94.0" fitWidth="94.0" layoutX="53.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@deals.png" />
                      </image>
@@ -55,7 +56,7 @@
 
             <Pane layoutX="654.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
                <children>
-                  <ImageView fx:id="ImgPropFind" fitHeight="115.0" fitWidth="150.0" layoutX="47.0" layoutY="23.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fx:id="ImgPropFind" fitHeight="94.0" fitWidth="94.0" layoutX="53.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@property_finder.png" />
                      </image>
@@ -67,7 +68,7 @@
             <!-- Row 2 -->
             <Pane layoutX="12.0" layoutY="285.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
                <children>
-                  <ImageView fx:id="ImgCustList" fitHeight="115.0" fitWidth="150.0" layoutX="47.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fx:id="ImgCustList" fitHeight="94.0" fitWidth="94.0" layoutX="53.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@customer_list.png" />
                      </image>
@@ -78,7 +79,7 @@
 
             <Pane layoutX="226.0" layoutY="285.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
                <children>
-                  <ImageView fx:id="ImgDelasHis" fitHeight="115.0" fitWidth="150.0" layoutX="47.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fx:id="ImgDelasHis" fitHeight="94.0" fitWidth="94.0" layoutX="53.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@deal_history.png" />
                      </image>
@@ -89,7 +90,7 @@
 
             <Pane layoutX="440.0" layoutY="285.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
                <children>
-                  <ImageView fx:id="ImgAnalytics" fitHeight="115.0" fitWidth="150.0" layoutX="45.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                  <ImageView fx:id="ImgAnalytics" fitHeight="94.0" fitWidth="94.0" layoutX="53.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
                      <image>
                         <Image url="@analytics.png" />
                      </image>
@@ -98,8 +99,17 @@
                </children>
             </Pane>
 
-            <Button fx:id="btnLogout" layoutX="50.0" layoutY="510.0" mnemonicParsing="false" onAction="#doLogout" prefHeight="40.0" prefWidth="120.0" styleClass="logout-button" text="Logout" />
+            <Pane layoutX="654.0" layoutY="285.0" prefHeight="200.0" prefWidth="200.0" styleClass="card">
+               <children>
+                  <ImageView fitHeight="94.0" fitWidth="94.0" layoutX="53.0" layoutY="21.0" mouseTransparent="true" preserveRatio="true" styleClass="logout-icon">
+                     <image>
+                        <Image url="@logout.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="btnLogout" layoutX="25.0" layoutY="146.0" mnemonicParsing="false" onAction="#doLogout" styleClass="logout-button" text="Logout" />
+               </children>
+            </Pane>
          </children>
       </Pane>
-   </children>
+   </StackPane>
 </AnchorPane>

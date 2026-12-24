@@ -15,6 +15,7 @@ module com.example.pms {
 
     //env
     requires io.github.cdimascio.dotenv.java;
+    requires mysql.connector.j;
 
     opens com.example.pms to javafx.fxml;
     exports com.example.pms;

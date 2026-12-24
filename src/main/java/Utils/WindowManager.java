@@ -8,6 +8,8 @@ import java.util.HashMap;
 
 public class WindowManager {
 
+    public static final String APP_NAME = "Nestora";
+
     private static HashMap<String, Stage> openWindows = new HashMap<>();
 
     public static void openWindow(String key, String fxmlPath){

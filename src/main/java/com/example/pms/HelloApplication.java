@@ -1,5 +1,6 @@
 package com.example.pms;
 
+import Utils.WindowManager;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
@@ -26,7 +27,7 @@ public class HelloApplication extends Application {
 
 
         Scene scene = new Scene(fxmlLoader.load(), 1019, 736);
-        stage.setTitle("Nestora");
+        stage.setTitle(WindowManager.APP_NAME);
         stage.setScene(scene);
         stage.show();
     }
