@@ -13,9 +13,9 @@
 <AnchorPane prefHeight="736.0" prefWidth="1019.0" stylesheets="@Login.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Login.LoginController">
    <children>
       <!-- Left Side - Branding with Full Image -->
-      <Pane layoutX="0.0" layoutY="0.0" prefHeight="750.0" prefWidth="540.0" styleClass="left-panel">
+      <Pane layoutX="0.0" layoutY="0.0" prefHeight="736.0" prefWidth="500.0" styleClass="left-panel">
          <children>
-            <ImageView fx:id="imgPrev1" fitHeight="751.0" fitWidth="500.0" layoutX="0.0" layoutY="0.0" pickOnBounds="true" preserveRatio="false">
+            <ImageView fx:id="imgPrev1" fitHeight="736.0" fitWidth="500.0" layoutX="0.0" layoutY="0.0" pickOnBounds="true" preserveRatio="false">
                <image>
                   <Image url="@Nestora.jpg" />
                </image>
@@ -29,14 +29,14 @@
       </Pane>
 
       <!-- Right Side - Login Form -->
-      <Pane layoutX="500.0" layoutY="0.0" prefHeight="751.0" prefWidth="519.0" styleClass="right-panel">
+      <Pane layoutX="500.0" layoutY="0.0" prefHeight="736.0" prefWidth="519.0" styleClass="right-panel">
          <children>
-            <Label layoutX="140.0" layoutY="105.0" prefHeight="44.0" prefWidth="255.0" styleClass="login-title" text="Welcome Back ">
+            <Label alignment="CENTER" layoutX="60.0" layoutY="105.0" prefHeight="44.0" prefWidth="380.0" styleClass="login-title" text="Welcome Back ">
                <font>
                   <Font size="36.0" />
                </font>
             </Label>
-            <Label layoutX="197.0" layoutY="151.0" styleClass="login-subtitle" text="Login to your account">
+            <Label alignment="CENTER" layoutX="60.0" layoutY="151.0" prefWidth="380.0" styleClass="login-subtitle" text="Login to your account">
                <font>
                   <Font size="14.0" />
                </font>
@@ -66,7 +66,7 @@
             </Button>
 
             <!-- Footer Text -->
-            <Label layoutX="264.0" layoutY="668.0" styleClass="footer-text" text="Manage Properties • Customers • Deals">
+            <Label alignment="CENTER" layoutX="60.0" layoutY="668.0" prefWidth="380.0" styleClass="footer-text" text="Manage Properties • Customers • Deals">
                <font>
                   <Font size="12.0" />
                </font>

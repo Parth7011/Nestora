@@ -1,227 +1,102 @@
-/* ================================
-   Customer Master - Main Background
-   ================================ */
-
 .root {
-    -fx-font-family: "Inter";
-    -fx-background-color: linear-gradient(
-            to bottom right,
-            #F5F8FF,
-            #EEF3FF
-    );
+    -fx-font-family: "System";
+    -fx-font-size: 13px;
+    -fx-background-color: linear-gradient(to bottom right, #F5F8FF, #EEF3FF);
+    -fx-accent: #4564D9;
+    -fx-focus-color: #4564D9;
+    -fx-faint-focus-color: #4564D922;
 }
 
-
-/* ================================
-   Main Content Pane
-   ================================ */
+Pane > Label {
+    -fx-text-fill: #253451;
+}
 
 AnchorPane > Pane {
-    -fx-background-color: transparent;
-}
-
-
-/* ================================
-   Page Title
-   ================================ */
-
-Label {
-    -fx-text-fill: #2E3445;
-    -fx-font-family: "Inter";
-}
-
-Label[text="Customer Master"] {
-    -fx-font-size: 24px;
-    -fx-font-weight: bold;
-}
-
-
-/* ================================
-   Form Labels
-   ================================ */
-
-Label {
-    -fx-font-size: 13px;
-    -fx-text-fill: #68748A;
-}
-
-
-/* ================================
-   Text Fields
-   ================================ */
-
-TextField {
-    -fx-background-color: #FFFFFF;
-    -fx-background-radius: 9px;
+    -fx-background-color: white;
+    -fx-background-radius: 16;
     -fx-border-color: #DCE5F5;
-    -fx-border-radius: 9px;
-    -fx-border-width: 1px;
-    -fx-padding: 0 11px;
-    -fx-text-fill: #2E3445;
-    -fx-prompt-text-fill: #A4AEC0;
-    -fx-font-size: 13px;
+    -fx-border-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(37, 57, 110, 0.10), 14, 0, 0, 4);
 }
 
-TextField:focused {
-    -fx-border-color: #5D7CFF;
-    -fx-border-width: 1.5px;
-    -fx-background-color: #FFFFFF;
-}
-
-
-/* ================================
-   Customer Type ComboBox
-   ================================ */
-
-ComboBox {
-    -fx-background-color: #FFFFFF;
-    -fx-background-radius: 9px;
+AnchorPane > Pane > Pane {
+    -fx-background-color: #FCFDFF;
+    -fx-background-radius: 12;
     -fx-border-color: #DCE5F5;
-    -fx-border-radius: 9px;
-    -fx-border-width: 1px;
-    -fx-font-size: 13px;
+    -fx-border-radius: 12;
 }
 
-ComboBox:focused {
-    -fx-border-color: #5D7CFF;
+Pane > TextField,
+Pane > ComboBox {
+    -fx-background-color: #F8FAFF;
+    -fx-background-insets: 0;
+    -fx-border-color: #CCD8ED;
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-min-height: 32;
+    -fx-text-fill: #253451;
+    -fx-prompt-text-fill: #687792;
 }
 
-.combo-box .list-cell {
-    -fx-background-color: transparent;
-    -fx-text-fill: #2E3445;
+Pane > TextField:hover,
+Pane > ComboBox:hover {
+    -fx-border-color: #95AAEB;
 }
 
-
-/* ================================
-   Photo Areas
-   ================================ */
-
-Rectangle {
-    -fx-fill: #FFFFFF;
-    -fx-stroke: #DCE5F5;
-    -fx-stroke-width: 1px;
+Pane > TextField:focused,
+Pane > ComboBox:focused {
+    -fx-border-color: #4564D9;
+    -fx-effect: dropshadow(gaussian, #4564D927, 6, 0, 0, 1);
 }
 
+Pane > .text-field { -fx-padding: 4 10; }
 
-/* ================================
-   Image Preview
-   ================================ */
+.combo-box > .list-cell { -fx-text-fill: #253451; }
+.combo-box > .arrow-button > .arrow { -fx-background-color: #4564D9; }
 
-ImageView {
-    -fx-opacity: 1;
+Pane > Rectangle {
+    -fx-fill: #F8FAFF;
+    -fx-stroke: #CCD8ED;
+    -fx-arc-width: 16;
+    -fx-arc-height: 16;
 }
 
-
-/* ================================
-   Buttons - General
-   ================================ */
-
-Button {
-    -fx-background-color: #5D7CFF;
+Pane > Button {
+    -fx-background-color: #4564D9;
+    -fx-background-insets: 0;
+    -fx-background-radius: 9;
     -fx-text-fill: white;
-    -fx-font-family: "Inter";
-    -fx-font-size: 13px;
     -fx-font-weight: bold;
-    -fx-background-radius: 9px;
-    -fx-border-radius: 9px;
-    -fx-padding: 8px 17px;
+    -fx-padding: 5 10;
+    -fx-min-height: 32;
     -fx-cursor: hand;
 }
 
-Button:hover {
-    -fx-background-color: #4A6BF5;
+Pane > Button:hover { -fx-background-color: #3654C4; }
+Pane > Button:pressed { -fx-background-color: #2945AD; }
+Pane > Button:focused {
+    -fx-border-color: #243F9B;
+    -fx-border-radius: 9;
+    -fx-border-insets: -2;
 }
 
-Button:pressed {
-    -fx-background-color: #3856D8;
+#btnUpdate, #btnBrowse1, #btnBrowse2 {
+    -fx-background-color: #E9EEFF;
+    -fx-text-fill: #344EAD;
 }
-
-
-/* ================================
-   Search Button
-   ================================ */
-
-#btnSearch {
-    -fx-background-color: #5D7CFF;
-}
-
-
-/* ================================
-   Browse Buttons
-   ================================ */
-
-#btnBrowse1,
-#btnBrowse2 {
-    -fx-background-color: #EAF0FF;
-    -fx-text-fill: #4D67D9;
-    -fx-border-color: #D3DEFA;
-    -fx-border-width: 1px;
-    -fx-border-radius: 9px;
-}
-
-#btnBrowse1:hover,
-#btnBrowse2:hover {
-    -fx-background-color: #DDE7FF;
-}
-
-
-/* ================================
-   Bottom Action Card
-   ================================ */
-
-Pane[layoutX="90.0"][layoutY="569.0"] {
-    -fx-background-color: #FFFFFF;
-    -fx-background-radius: 16px;
-    -fx-border-color: #DCE5F5;
-    -fx-border-width: 1px;
-    -fx-border-radius: 16px;
-    -fx-effect: dropshadow(
-            gaussian,
-            rgba(60, 80, 130, 0.10),
-            18,
-            0.15,
-            0,
-            5
-    );
-}
-
-
-/* ================================
-   Bottom Action Buttons
-   ================================ */
-
-#btnSave,
-#btnUpdate {
-    -fx-background-color: #5D7CFF;
-}
-
-#btnSave:hover,
-#btnUpdate:hover {
-    -fx-background-color: #4A6BF5;
-}
-
+#btnUpdate:hover, #btnBrowse1:hover, #btnBrowse2:hover { -fx-background-color: #DCE5FF; }
+#btnUpdate:pressed, #btnBrowse1:pressed, #btnBrowse2:pressed { -fx-background-color: #CCD9FF; }
 
 #btnDelete {
-    -fx-background-color: #FFF0F2;
-    -fx-text-fill: #D94D68;
-    -fx-border-color: #FFD5DD;
-    -fx-border-width: 1px;
-    -fx-border-radius: 9px;
+    -fx-background-color: #FFEBEF;
+    -fx-text-fill: #AC2439;
 }
-
-#btnDelete:hover {
-    -fx-background-color: #FFE3E8;
-}
-
+#btnDelete:hover { -fx-background-color: #FFDCE3; }
+#btnDelete:pressed { -fx-background-color: #FFCDD7; }
 
 #btnClear {
-    -fx-background-color: #F0F3F8;
-    -fx-text-fill: #536078;
-    -fx-border-color: #DCE3EF;
-    -fx-border-width: 1px;
-    -fx-border-radius: 9px;
+    -fx-background-color: #EDF1F7;
+    -fx-text-fill: #43516C;
 }
-
-#btnClear:hover {
-    -fx-background-color: #E5EAF2;
-}
+#btnClear:hover { -fx-background-color: #DFE6F0; }
+#btnClear:pressed { -fx-background-color: #D0DBE9; }

@@ -1,307 +1,138 @@
-/* =========================================
-   BROWSE DEALS - NESTORA
-   ========================================= */
-
 .root {
-    -fx-font-family: "Inter";
-    -fx-background-color: linear-gradient(
-            to bottom right,
-            #F5F8FF,
-            #EEF3FF
-    );
+    -fx-font-family: "System";
+    -fx-font-size: 13px;
+    -fx-background-color: linear-gradient(to bottom right, #F5F8FF, #EEF3FF);
+    -fx-accent: #4564D9;
+    -fx-focus-color: #4564D9;
+    -fx-faint-focus-color: #4564D922;
 }
 
-
-/* =========================================
-   MAIN CONTAINER
-   ========================================= */
+Pane > Label {
+    -fx-text-fill: #253451;
+}
 
 AnchorPane > Pane {
-    -fx-background-color: transparent;
-}
-
-
-/* =========================================
-   PAGE TITLE
-   ========================================= */
-
-Label {
-    -fx-font-family: "Inter";
-    -fx-text-fill: #2E3445;
-    -fx-font-weight: normal;
-}
-
-Label[text="Find Deals"] {
-    -fx-font-size: 23px;
-    -fx-font-weight: bold;
-}
-
-
-/* =========================================
-   SEARCH / FILTER CARD
-   ========================================= */
-
-Pane[layoutX="30.0"][layoutY="72.0"] {
-    -fx-background-color: #FFFFFF;
-
-    -fx-background-radius: 18px;
-
+    -fx-background-color: white;
+    -fx-background-radius: 16;
     -fx-border-color: #DCE5F5;
-    -fx-border-width: 1px;
-    -fx-border-radius: 18px;
-
-    -fx-effect: dropshadow(
-            gaussian,
-            rgba(60, 80, 130, 0.10),
-            16,
-            0.15,
-            0,
-            4
-    );
+    -fx-border-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(37, 57, 110, 0.10), 14, 0, 0, 4);
 }
 
-
-/* Filter labels - normal weight */
-
-Pane[layoutX="30.0"][layoutY="72.0"] Label {
-    -fx-text-fill: #536078;
-    -fx-font-weight: normal;
+AnchorPane > Pane > Pane {
+    -fx-background-color: #FCFDFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #DCE5F5;
+    -fx-border-radius: 12;
 }
 
-
-/* =========================================
-   SEARCH TEXT FIELD
-   ========================================= */
-
-#txtSearch {
+Pane > TextField,
+Pane > DatePicker {
     -fx-background-color: #F8FAFF;
-
-    -fx-background-radius: 9px;
-    -fx-border-color: #DCE5F5;
-    -fx-border-width: 1px;
-    -fx-border-radius: 9px;
-
-    -fx-padding: 0 12px;
-
-    -fx-text-fill: #2E3445;
-    -fx-prompt-text-fill: #A4AEC0;
-
-    -fx-font-size: 12px;
-    -fx-font-weight: normal;
+    -fx-background-insets: 0;
+    -fx-border-color: #CCD8ED;
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-min-height: 32;
+    -fx-text-fill: #253451;
+    -fx-prompt-text-fill: #687792;
 }
 
-#txtSearch:focused {
-    -fx-background-color: #FFFFFF;
-    -fx-border-color: #5D7CFF;
+Pane > TextField:hover,
+Pane > DatePicker:hover {
+    -fx-border-color: #95AAEB;
 }
 
-
-/* =========================================
-   DATE PICKER
-   ========================================= */
-
-#dateReg {
-    -fx-background-color: #F8FAFF;
-
-    -fx-background-radius: 9px;
-    -fx-border-color: #DCE5F5;
-    -fx-border-width: 1px;
-    -fx-border-radius: 9px;
-
-    -fx-font-size: 12px;
-    -fx-font-weight: normal;
+Pane > TextField:focused,
+Pane > DatePicker:focused {
+    -fx-border-color: #4564D9;
+    -fx-effect: dropshadow(gaussian, #4564D927, 6, 0, 0, 1);
 }
 
-#dateReg:focused {
-    -fx-background-color: #FFFFFF;
-    -fx-border-color: #5D7CFF;
-}
+Pane > .text-field { -fx-padding: 4 10; }
 
-#dateReg .text-field {
+.date-picker > .text-field, .date-picker > .arrow-button {
     -fx-background-color: transparent;
-    -fx-border-color: transparent;
-    -fx-text-fill: #2E3445;
-    -fx-font-weight: normal;
+    -fx-background-insets: 0;
 }
 
+.radio-button { -fx-text-fill: #253451; -fx-cursor: hand; }
+.radio-button:selected .radio { -fx-background-color: #4564D9; }
+.radio-button:selected .dot { -fx-background-color: white; }
+.radio-button:focused .radio { -fx-effect: dropshadow(gaussian, #4564D980, 6, 0, 0, 0); }
 
-/* =========================================
-   RADIO BUTTONS
-   ========================================= */
-
-#radPenReg,
-#radDoneReg {
-    -fx-text-fill: #536078;
-    -fx-font-size: 12px;
+Pane > Button {
+    -fx-background-color: #4564D9;
+    -fx-background-insets: 0;
+    -fx-background-radius: 9;
+    -fx-text-fill: white;
     -fx-font-weight: bold;
-}
-
-#radPenReg .radio,
-#radDoneReg .radio {
-    -fx-background-color: #FFFFFF;
-    -fx-border-color: #C4CFE3;
-    -fx-border-width: 1.5px;
-    -fx-border-radius: 50%;
-}
-
-#radPenReg:selected .radio,
-#radDoneReg:selected .radio {
-    -fx-background-color: #5D7CFF;
-    -fx-border-color: #5D7CFF;
-}
-
-#radPenReg:selected .dot,
-#radDoneReg:selected .dot {
-    -fx-background-color: #FFFFFF;
-}
-
-
-/* =========================================
-   SHOW DETAILS BUTTON
-   ========================================= */
-
-#btnDetails {
-    -fx-background-color: #5D7CFF;
-    -fx-text-fill: #FFFFFF;
-
-    -fx-font-family: "Inter";
-    -fx-font-size: 12px;
-    -fx-font-weight: bold;
-
-    -fx-background-radius: 9px;
-    -fx-border-radius: 9px;
-
+    -fx-padding: 5 10;
+    -fx-min-height: 32;
     -fx-cursor: hand;
 }
 
-#btnDetails:hover {
-    -fx-background-color: #4A6BF5;
+Pane > Button:hover { -fx-background-color: #3654C4; }
+Pane > Button:pressed { -fx-background-color: #2945AD; }
+Pane > Button:focused {
+    -fx-border-color: #243F9B;
+    -fx-border-radius: 9;
+    -fx-border-insets: -2;
 }
-
-#btnDetails:pressed {
-    -fx-background-color: #3856D8;
-}
-
-
-/* =========================================
-   DEALS TABLE
-   ========================================= */
-
-#TableDeals {
-    -fx-background-color: #FFFFFF;
-
-    -fx-background-radius: 14px;
-    -fx-border-color: #DCE5F5;
-    -fx-border-width: 1px;
-    -fx-border-radius: 14px;
-
-    -fx-effect: dropshadow(
-            gaussian,
-            rgba(60, 80, 130, 0.08),
-            14,
-            0.12,
-            0,
-            4
-    );
-}
-
-
-/* =========================================
-   TABLE HEADER
-   ========================================= */
-
-#TableDeals .column-header-background {
-    -fx-background-color: #F4F7FD;
-    -fx-background-radius: 14px 14px 0 0;
-}
-
-#TableDeals .column-header {
-    -fx-background-color: transparent;
-    -fx-border-color: transparent;
-}
-
-#TableDeals .column-header .label {
-    -fx-text-fill: #536078;
-    -fx-font-size: 12px;
-    -fx-font-weight: bold;
-}
-
-
-/* =========================================
-   TABLE ROWS
-   ========================================= */
-
-#TableDeals .table-row-cell {
-    -fx-background-color: #FFFFFF;
-    -fx-border-color: transparent;
-}
-
-#TableDeals .table-row-cell:odd {
-    -fx-background-color: #FAFCFF;
-}
-
-#TableDeals .table-row-cell:hover {
-    -fx-background-color: #F2F5FF;
-}
-
-#TableDeals .table-row-cell:selected {
-    -fx-background-color: #E7EDFF;
-}
-
-#TableDeals .table-cell {
-    -fx-text-fill: #394257;
-    -fx-font-size: 12px;
-    -fx-font-weight: normal;
-    -fx-border-color: transparent;
-}
-
-
-/* =========================================
-   BOTTOM BUTTONS
-   ========================================= */
-
-#btnExcel,
-#btnPDF {
-    -fx-font-family: "Inter";
-    -fx-font-size: 12px;
-    -fx-font-weight: bold;
-
-    -fx-background-radius: 9px;
-    -fx-border-radius: 9px;
-
-    -fx-cursor: hand;
-}
-
-
-/* =========================================
-   EXPORT TO EXCEL
-   ========================================= */
-
-#btnExcel {
-    -fx-background-color: #E1F6EA;
-    -fx-text-fill: #24945A;
-
-    -fx-border-color: #C8EBD7;
-    -fx-border-width: 1px;
-}
-
-#btnExcel:hover {
-    -fx-background-color: #D5F0E0;
-}
-
-
-/* =========================================
-   GENERATE PDF
-   ========================================= */
 
 #btnPDF {
     -fx-background-color: #E9EEFF;
-    -fx-text-fill: #4D67D9;
+    -fx-text-fill: #344EAD;
+}
+#btnPDF:hover { -fx-background-color: #DCE5FF; }
+#btnPDF:pressed { -fx-background-color: #CCD9FF; }
 
-    -fx-border-color: #D2DDF8;
-    -fx-border-width: 1px;
+#btnExcel {
+    -fx-background-color: #DFF6EC;
+    -fx-text-fill: #116B4A;
+}
+#btnExcel:hover { -fx-background-color: #CBF0DF; }
+#btnExcel:pressed { -fx-background-color: #B6E6D2; }
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-background-radius: 10;
+    -fx-border-color: #DCE5F5;
+    -fx-border-radius: 10;
+    -fx-padding: 1;
+    -fx-table-cell-border-color: transparent;
 }
 
-#btnPDF:hover {
-    -fx-background-color: #DDE6FF;
+.table-view:focused { -fx-border-color: #8DA4EE; }
+.table-view .column-header-background {
+    -fx-background-color: #EAF0FF;
+    -fx-background-radius: 9 9 0 0;
 }
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-pref-height: 38;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #334779;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-cell-size: 36;
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+}
+
+.table-row-cell:filled:odd { -fx-background-color: #F8FAFF; }
+.table-row-cell:filled:hover { -fx-background-color: #EDF2FF; }
+.table-row-cell:filled:selected { -fx-background-color: #DCE6FF; }
+.table-cell {
+    -fx-text-fill: #253451;
+    -fx-alignment: center-left;
+    -fx-padding: 0 8;
+}
+.table-row-cell:selected .table-cell { -fx-text-fill: #213C93; }

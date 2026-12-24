@@ -14,14 +14,14 @@
 
 <AnchorPane prefHeight="707.0" prefWidth="787.0" stylesheets="@BrowseDeals.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="BrowseDeals.BrowseDealsController">
    <children>
-      <Pane layoutX="13.0" layoutY="14.0" prefHeight="667.0" prefWidth="761.0" style="-fx-border-color: black;">
+      <Pane layoutX="13.0" layoutY="14.0" prefHeight="667.0" prefWidth="761.0">
          <children>
             <TableView fx:id="TableDeals" layoutX="29.0" layoutY="251.0" prefHeight="358.0" prefWidth="704.0" />
             <Button fx:id="btnExcel" layoutX="231.0" layoutY="627.0" mnemonicParsing="false" onAction="#doExportExcel" prefHeight="26.0" prefWidth="107.0" text="Export To Excel" />
             <Button fx:id="btnPDF" layoutX="374.0" layoutY="625.0" mnemonicParsing="false" onAction="#doGenPDF" prefHeight="26.0" prefWidth="107.0" text="Generate PDF" />
-            <Label layoutX="299.0" layoutY="23.0" text="Find Deals">
+            <Label alignment="CENTER" layoutY="14.0" prefHeight="32.0" prefWidth="761.0" text="Find Deals">
                <font>
-                  <Font size="23.0" />
+                  <Font name="System Bold" size="24.0" />
                </font>
             </Label>
             <Pane layoutX="30.0" layoutY="72.0" prefHeight="151.0" prefWidth="704.0" >

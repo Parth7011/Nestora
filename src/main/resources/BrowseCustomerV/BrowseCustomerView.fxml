@@ -13,9 +13,9 @@
    <children>
       <Pane layoutX="23.0" layoutY="24.0" prefHeight="543.0" prefWidth="749.0">
          <children>
-            <Label layoutX="277.0" layoutY="14.0" prefHeight="38.0" prefWidth="166.0" text="Browse Customer">
+            <Label alignment="CENTER" layoutY="14.0" prefHeight="32.0" prefWidth="749.0" text="Browse Customer">
                <font>
-                  <Font size="21.0" />
+                  <Font name="System Bold" size="24.0" />
                </font>
             </Label>
             <ComboBox fx:id="comboCategory" layoutX="45.0" layoutY="112.0" prefHeight="26.0" prefWidth="203.0" />

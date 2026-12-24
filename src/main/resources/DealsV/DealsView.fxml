@@ -14,12 +14,12 @@
    <children>
       <Pane layoutX="16.0" layoutY="13.0" prefHeight="631.0" prefWidth="608.0">
          <children>
-            <Label layoutX="213.0" layoutY="13.0" prefHeight="28.0" prefWidth="154.0" text="Finalized Deals">
+            <Label alignment="CENTER" layoutY="10.0" prefHeight="32.0" prefWidth="608.0" text="Finalized Deals">
                <font>
-                  <Font size="23.0" />
+                  <Font name="System Bold" size="24.0" />
                </font>
             </Label>
-            <Pane layoutX="11.0" layoutY="47.0" prefHeight="141.0" prefWidth="580.0" style="-fx-border-color: black;">
+            <Pane layoutX="11.0" layoutY="47.0" prefHeight="141.0" prefWidth="580.0">
                <children>
                   <Label layoutX="18.0" layoutY="12.0" prefHeight="17.0" prefWidth="66.0" text="Property Id" />
                   <Label layoutX="16.0" layoutY="72.0" prefHeight="17.0" prefWidth="66.0" text="Seller Name" />
@@ -30,7 +30,7 @@
                   <TextField fx:id="txtSellerMob" layoutX="298.0" layoutY="93.0" />
                </children>
             </Pane>
-            <Pane layoutX="10.0" layoutY="197.0" prefHeight="161.0" prefWidth="584.0" style="-fx-border-color: black;">
+            <Pane layoutX="10.0" layoutY="197.0" prefHeight="161.0" prefWidth="584.0">
                <children>
                   <Label layoutX="27.0" layoutY="17.0" prefHeight="17.0" prefWidth="75.0" text="Buyer Name" />
                   <Label layoutX="28.0" layoutY="89.0" prefHeight="17.0" prefWidth="111.0" text="Final Deal Amount" />
@@ -44,7 +44,7 @@
                   <DatePicker fx:id="dateDeal" layoutX="407.0" layoutY="112.0" prefHeight="26.0" prefWidth="152.0" />
                </children>
             </Pane>
-            <Pane layoutX="12.0" layoutY="370.0" prefHeight="193.0" prefWidth="582.0" style="-fx-border-color: black;">
+            <Pane layoutX="12.0" layoutY="370.0" prefHeight="193.0" prefWidth="582.0">
                <children>
                   <DatePicker fx:id="dateReg" layoutX="14.0" layoutY="37.0" prefHeight="26.0" prefWidth="171.0" />
                   <Label layoutX="15.0" layoutY="12.0" prefHeight="21.0" prefWidth="94.0" text="Registry Date" />

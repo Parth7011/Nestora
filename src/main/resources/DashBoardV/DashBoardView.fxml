@@ -13,7 +13,7 @@
       <Pane layoutX="16.0" layoutY="20.0" prefHeight="580.0" prefWidth="888.0" styleClass="content-pane">
          <children>
 
-            <Label layoutX="248.0" layoutY="-25.0" prefHeight="103.0" prefWidth="434.0" styleClass="dashboard-title" text="Admin DashBoard">
+            <Label layoutX="216.0" layoutY="0.0" prefHeight="50.0" prefWidth="434.0" styleClass="dashboard-title" text="Admin DashBoard">
                <font>
                   <Font size="32.0" />
                </font>
@@ -27,7 +27,7 @@
                         <Image url="@customer.png" />
                      </image>
                   </ImageView>
-                  <Button fx:id="btnAddCustomer" layoutX="52.0" layoutY="148.0" mnemonicParsing="false" onAction="#doOpenCustomer" styleClass="card-button" text=" Customers" />
+                  <Button fx:id="btnAddCustomer" layoutX="25.0" layoutY="146.0" mnemonicParsing="false" onAction="#doOpenCustomer" styleClass="card-button" text=" Customers" />
                </children>
             </Pane>
 
@@ -38,7 +38,7 @@
                         <Image url="@property.png" />
                      </image>
                   </ImageView>
-                  <Button fx:id="btnAddProperty" layoutX="59.0" layoutY="151.0" mnemonicParsing="false" onAction="#doOpenProperty" styleClass="card-button" text=" Properties" />
+                  <Button fx:id="btnAddProperty" layoutX="25.0" layoutY="146.0" mnemonicParsing="false" onAction="#doOpenProperty" styleClass="card-button" text=" Properties" />
                </children>
             </Pane>
 
@@ -49,7 +49,7 @@
                         <Image url="@deals.png" />
                      </image>
                   </ImageView>
-                  <Button fx:id="btnAddDeals" layoutX="64.0" layoutY="148.0" mnemonicParsing="false" onAction="#doOpenDeals" styleClass="card-button" text=" Deals" />
+                  <Button fx:id="btnAddDeals" layoutX="25.0" layoutY="146.0" mnemonicParsing="false" onAction="#doOpenDeals" styleClass="card-button" text=" Deals" />
                </children>
             </Pane>
 
@@ -60,7 +60,7 @@
                         <Image url="@property_finder.png" />
                      </image>
                   </ImageView>
-                  <Button fx:id="btnPropFind" layoutX="42.0" layoutY="144.0" mnemonicParsing="false" onAction="#doFindProp" styleClass="card-button" text="Property Finder" />
+                  <Button fx:id="btnPropFind" layoutX="25.0" layoutY="146.0" mnemonicParsing="false" onAction="#doFindProp" styleClass="card-button" text="Property Finder" />
                </children>
             </Pane>
 
@@ -72,7 +72,7 @@
                         <Image url="@customer_list.png" />
                      </image>
                   </ImageView>
-                  <Button fx:id="btnCustList" layoutX="45.0" layoutY="149.0" mnemonicParsing="false" onAction="#doListCust" styleClass="card-button" text="Customer List" />
+                  <Button fx:id="btnCustList" layoutX="25.0" layoutY="146.0" mnemonicParsing="false" onAction="#doListCust" styleClass="card-button" text="Customer List" />
                </children>
             </Pane>
 
@@ -83,7 +83,7 @@
                         <Image url="@deal_history.png" />
                      </image>
                   </ImageView>
-                  <Button fx:id="btnDealsHis" layoutX="48.0" layoutY="148.0" mnemonicParsing="false" onAction="#doShowDeals" styleClass="card-button" text="Deal History" />
+                  <Button fx:id="btnDealsHis" layoutX="25.0" layoutY="146.0" mnemonicParsing="false" onAction="#doShowDeals" styleClass="card-button" text="Deal History" />
                </children>
             </Pane>
 
@@ -94,7 +94,7 @@
                         <Image url="@analytics.png" />
                      </image>
                   </ImageView>
-                  <Button fx:id="btnAnalytics" layoutX="57.0" layoutY="147.0" mnemonicParsing="false" onAction="#doShowAnalytics" styleClass="card-button" text="Analytics" />
+                  <Button fx:id="btnAnalytics" layoutX="25.0" layoutY="146.0" mnemonicParsing="false" onAction="#doShowAnalytics" styleClass="card-button" text="Analytics" />
                </children>
             </Pane>
 
